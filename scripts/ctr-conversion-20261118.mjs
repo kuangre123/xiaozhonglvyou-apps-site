@@ -69,11 +69,11 @@ export function updateHomepage(original) {
   let html = original;
   html = html.replace(
     /<div class="nav-links">[\s\S]*?<\/div>/,
-    '<div class="nav-links"><a href="tools.html" data-free-tools-nav lang="en" hreflang="en">Free tools</a> <a href="apps.html">Apps</a> <a href="guides.html">Guides</a> <a href="regions.html">Regions</a> <a href="about.html">About</a> <a href="#discovery">Find an app</a> <a href="#faq">FAQ</a></div>'
+    '<div class="nav-links"><a href="tools.html" data-free-tools-nav lang="en" hreflang="en">Free tools</a> <a href="apps.html">Apps</a> <a href="guides.html">Guides</a> <a href="regions.html">Regions</a> <a href="about.html">About</a> <a href="#faq">FAQ</a></div>'
   );
   html = html.replace(
     /<div class="hero-actions" aria-label="Primary actions">[\s\S]*?<\/div>/,
-    '<div class="hero-actions" aria-label="Primary actions"><a class="button button-primary" href="#apps">View apps</a> <a class="button button-secondary" href="ai-photo-classification.html">See 9 AI photo categories</a> <a class="button button-secondary" href="tools.html">Try free browser tools</a></div>'
+    '<div class="hero-actions" aria-label="Primary actions"><a class="button button-primary" href="https://apps.apple.com/us/app/ai-cleaning-photo-cleaner/id6768019606?uo=4" target="_blank" rel="noopener noreferrer" aria-label="Get AI Cleaning - Photo Cleaner on the App Store (opens in a new tab)" data-analytics-event="app_store_click" data-store-product="ai-cleaning-photo-cleaner" data-storefront="ios-app-store">Get it on the App Store</a> <a class="button button-secondary" href="gif-maker.html">Make GIFs on iPhone</a> <a class="button button-secondary" href="#apps">See all 9 apps</a></div>'
   );
   return minifyHtml(html);
 }
