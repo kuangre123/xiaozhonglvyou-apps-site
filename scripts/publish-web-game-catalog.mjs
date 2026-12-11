@@ -208,7 +208,7 @@ export async function publishGameCatalog(siteDir = new URL('../', import.meta.ur
     const c = locales[locale];
     const footerLink = `<a href="#web-games">${c.homeJump}</a>`;
     const updated = replaceSection(html, section, locale === 'en'
-      ? /<section class="section intro-band"/
+      ? /<\/main>/
       : /<section class="section content-section" id="browser-tools-cn"/);
     await put(home, updated.includes(footerLink) ? updated
       : updated.replace(/(<footer class="footer">[\s\S]*?<div>)(?=<a )/, `$1${footerLink} `));
