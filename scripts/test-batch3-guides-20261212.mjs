@@ -1,0 +1,60 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+
+// December 2026 SEO batch 3: new storage guides linked from the guide hub and storage guide.
+const origin = "https://www.xiaozhonglvyou.com";
+const read = (file) => readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
+const guides = ["iphone-system-data-guide.html", "free-up-icloud-storage-guide.html"];
+
+const jsonLd = (html) =>
+  [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+
+const countVisibleMainWords = (html) => {
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? html;
+  const text = main.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+  return text ? text.split(/\s+/).length : 0;
+};
+
+for (const file of guides) {
+  test(`${file} has indexable metadata and valid structured data`, () => {
+    const html = read(file);
+    const url = `${origin}/${file}`;
+    const title = html.match(/<title>([^<]+)<\/title>/)[1];
+    const description = html.match(/<meta name="description" content="([^"]+)">/)[1];
+    assert.ok(title.length <= 60, `title too long: ${title}`);
+    assert.ok(description.length <= 155, `description too long: ${description.length}`);
+    assert.match(html, new RegExp(`<link rel="canonical" href="${url}">`));
+    assert.match(html, /<meta name="robots" content="index,follow,max-image-preview:large">/);
+    assert.equal((html.match(/<h1>/g) ?? []).length, 1);
+
+    const nodes = jsonLd(html);
+    const article = nodes.find((n) => n["@type"] === "Article");
+    assert.equal(article.mainEntityOfPage, url);
+    assert.equal(article.headline, title.replace(/&amp;/g, "&"));
+    assert.equal(article.wordCount, countVisibleMainWords(html));
+    assert.ok(article.citation.every((c) => c.startsWith("https://support.apple.com/")));
+    assert.equal(nodes.find((n) => n["@type"] === "BreadcrumbList").itemListElement[2].item, url);
+    const faq = nodes.find((n) => n["@type"] === "FAQPage");
+    for (const q of faq.mainEntity) assert.ok(html.includes(`<summary>${q.name.replace(/&/g, "&amp;")}</summary>`) || html.includes(q.name));
+  });
+
+  test(`${file} is listed in sitemaps, feeds and search index`, () => {
+    const url = `${origin}/${file}`;
+    for (const f of ["sitemap.xml", "sitemap-articles.xml", "sitemap.txt", "feed.xml", "atom.xml", "llms.txt"]) {
+      assert.ok(read(f).includes(url), `${f} is missing ${file}`);
+    }
+    const index = JSON.parse(read("search-index.json"));
+    assert.equal(index.pageCount, index.pages.length);
+    assert.ok(index.pages.some((p) => p.url === url));
+  });
+
+  test(`${file} is linked from the guide hub`, () => {
+    assert.ok(read("guides.html").includes(`<a href="${file}">`));
+  });
+}
+
+test("storage cleanup guide links to both new guides", () => {
+  const html = read("iphone-storage-cleanup-guide.html");
+  for (const file of guides) assert.ok(html.includes(`href="${file}"`));
+});

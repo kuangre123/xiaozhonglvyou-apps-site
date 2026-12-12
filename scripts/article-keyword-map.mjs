@@ -9,6 +9,7 @@ export const articleKeywordsByFile = new Map([
   ["best-travel-translator-apps-iphone.html", ["translator app for iPhone", "best translator app for iPhone", "best translation app for iPhone", "translation app for iPhone", "best translator apps for travel", "Apple Translate vs Google Translate", "offline translator app", "camera translator app", "voice translator app"]],
   ["duplicate-photo-cleaner-cn.html", ["重复照片清理", "iPhone重复照片", "相似照片整理", "iPhone相册清理", "截图清理", "模糊照片复查"]],
   ["duplicate-photo-cleaner-guide.html", ["duplicate photo cleaner", "duplicate photo cleaner iPhone", "find duplicate photos iPhone", "delete duplicate photos iPhone", "similar photo review"]],
+  ["free-up-icloud-storage-guide.html", ["free up iCloud storage", "iCloud storage full", "free up iCloud storage without losing photos", "delete iCloud backup", "iCloud Photos storage", "reduce iCloud storage"]],
   ["ipad-photo-organizer-cn.html", ["iPad照片整理", "iPad相册清理", "AI照片分类", "iCloud照片同步", "重复照片复查", "截图和文档整理"]],
   ["ipad-photo-organizer-guide.html", ["iPad photo organizer", "iPad photo cleanup", "iPad photo organization", "iCloud Photos cleanup", "duplicate photo review", "large video cleanup"]],
   ["iphone-foto-cleaner-de.html", ["iPhone Foto Cleaner", "KI Fotos sortieren", "doppelte Fotos iPhone", "iPhone Fotos aufräumen", "ähnliche Fotos prüfen", "iPhone Speicher bereinigen"]],
@@ -27,6 +28,7 @@ export const articleKeywordsByFile = new Map([
   ["screen-sharing-privacy-guide.html", ["how to hide notifications when screen sharing on Mac", "Mac hide notifications when sharing screen", "Mac screen sharing privacy", "share screen privacy settings Mac", "hide private windows Mac"]],
   ["seedance-ai-tools-cn.html", ["Seedance 2.5工具", "AI视频创作工具", "创作者素材整理", "AI照片分类", "重复素材清理", "旅行拍摄翻译"]],
   ["seedance-ai-tools.html", ["Seedance 2.5 tools", "AI creator tools", "AI video workflow", "photo organization for creators", "duplicate media cleanup", "travel translation for creators"]],
+  ["iphone-system-data-guide.html", ["iPhone System Data", "what is System Data on iPhone", "reduce System Data iPhone", "iPhone storage full System Data", "clear System Data iPhone", "iPhone Other storage"]],
   ["travel-translator-cn.html", ["出国翻译", "iPhone旅行翻译", "语音翻译", "拍照OCR翻译", "离线翻译", "旅行语言工具"]],
   ["travel-translator.html", ["travel translator", "voice translation", "camera translation", "travel language app", "on-device travel tools", "offline translation"]],
   ["voice-camera-translator-guide.html", ["how to translate menus on iPhone", "translate a menu on iPhone", "Apple Translate camera", "camera translator for menus", "iPhone travel translation", "voice translator for travel", "travel conversation translator"]]
