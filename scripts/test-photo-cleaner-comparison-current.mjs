@@ -15,13 +15,13 @@ const nodes = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*
   });
 
 test("comparison keeps its established intent, canonical, and synchronized freshness", async () => {
-  assert.ok(html.includes("<title>Best Photo Cleaner App for iPhone: 3 Compared (2026)</title>"));
+  assert.ok(html.includes("<title>Best Photo Cleaner Apps for iPhone (2026): 3 Compared</title>"));
   assert.ok(html.includes(`rel="canonical" href="https://www.xiaozhonglvyou.com/${file}"`));
   assert.ok(html.includes('href="iphone-photo-cleaner.html#photo-cleaner-free-allowance">AI Cleaning free cleanup allowance</a>'));
   assert.ok(html.includes('Updated <time datetime="2026-10-03">October 3, 2026</time>'));
   assert.ok(html.includes('article:modified_time" content="2026-10-03"'));
   const article = nodes.find((node) => node["@type"] === "Article");
-  assert.equal(article.headline, "Best Photo Cleaner App for iPhone: 3 Compared (2026)");
+  assert.equal(article.headline, "Best Photo Cleaner Apps for iPhone (2026): 3 Compared");
   assert.ok(article.keywords.includes("best photo cleaner app for iPhone"));
   assert.equal(article.dateModified, "2026-10-03");
   assert.equal(article.citation.length, 6);

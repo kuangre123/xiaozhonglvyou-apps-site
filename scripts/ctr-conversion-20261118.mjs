@@ -81,10 +81,10 @@ export function updateHomepage(original) {
 export function updateGifMakerProduct(original) {
   const file = "gif-maker.html";
   if (!original.includes(`<link rel="canonical" href="${origin}/${file}">`)) throw new Error(`Unexpected ${file} canonical`);
-  const title = "GIF Maker & Editor for iPhone: Video, Live Photo ($0.99)";
-  const description = "Make and edit GIFs on iPhone from video, Live Photos, or pictures. Adjust per-frame timing, captions, reverse, and boomerang on-device. $0.99, no watermark.";
+  const title = "GIF Maker App for iPhone: Video & Live Photo to GIF";
+  const description = "GIFmaker turns videos, photos and Live Photos into GIFs on iPhone, with per-frame timing, captions, reverse and boomerang.";
   let html = setMetaAndTitle(original, { title, description });
-  html = html.replace(/<h1>[\s\S]*?<\/h1>/, "<h1>Make and edit GIFs on iPhone from video or Live Photos.</h1>");
+  html = html.replace(/<h1>[\s\S]*?<\/h1>/, "<h1>Make GIFs on iPhone from videos, photos and Live Photos</h1>");
   html = html.replace(
     /<p class="hero-summary">[\s\S]*?<\/p>/,
     '<p class="hero-summary">Turn videos, Live Photos, or pictures into GIFs — or edit frame timing, captions, canvas ratios, reverse, and boomerang on-device. US App Store price: $0.99 upfront, with no watermark.</p>'
@@ -119,8 +119,8 @@ export function updateGifMakerProduct(original) {
 export function updateGifComparisonPage(original) {
   const file = "best-gif-maker-apps-iphone.html";
   if (!original.includes(`<link rel="canonical" href="${origin}/${file}">`)) throw new Error(`Unexpected ${file} canonical`);
-  const title = "Best iPhone GIF Maker Apps (2026): Free vs $0.99 No-Sub";
-  const description = "Compare 3 iPhone GIF maker & editor apps: $0.99 one-time no-watermark GIFmaker vs free-to-try ImgPlay and GIF Maker subscriptions, formats, and privacy.";
+  const title = "Best GIF Maker Apps for iPhone (2026)";
+  const description = "The GIF maker apps worth installing on iPhone, compared on video import, text, file size, watermarks and price.";
   let html = setMetaAndTitle(original, { title, description });
   html = html.replace(/(<meta\b(?=[^>]*property="article:modified_time")[^>]*content=")[^"]*(")/, `$1${modifiedDate}$2`);
   html = html.replace(
@@ -142,8 +142,8 @@ export function updateGifComparisonPage(original) {
 export function updateMacScreenPrivacy(original) {
   const file = "mac-screen-privacy.html";
   if (!original.includes(`<link rel="canonical" href="${origin}/${file}">`)) throw new Error(`Unexpected ${file} canonical`);
-  const title = "Mac Privacy Screen App: Hide Windows & Peek Alerts (Free)";
-  const description = "Mac privacy screen software with local face-peek alerts, selected window hiding, and screen-share blocks. Try Lite free or get the $2.99 one-time Mac app.";
+  const title = "Mac Privacy Screen App: Hide Windows When Sharing";
+  const description = "Anti-spy screen hides sensitive windows and notifications on your Mac during screen sharing, presentations and in open offices.";
   let html = setMetaAndTitle(original, { title, description });
   html = html.replace(
     /<div class="hero-actions" aria-label="Mac privacy actions">[\s\S]*?<\/div>/,
@@ -169,8 +169,8 @@ export function updateMacScreenPrivacy(original) {
 export function updateAutoBikeGuide(original) {
   const file = "automatic-bike-ride-tracker-iphone.html";
   if (!original.includes(`<link rel="canonical" href="${origin}/${file}">`)) throw new Error(`Unexpected ${file} canonical`);
-  const title = "Auto Bike Ride Tracker for iPhone (With or Without Watch)";
-  const description = "Track bike rides on iPhone automatically without tapping Start — with or without Apple Watch. Compare Workout reminders vs HappyRide free GPS tracking.";
+  const title = "How to Track Bike Rides Automatically on iPhone";
+  const description = "Log bike rides without pressing start: compare Apple Workout reminders with HappyRide automatic tracking, with or without Apple Watch.";
   let html = setMetaAndTitle(original, { title, description });
   html = html.replace(/(<meta\b(?=[^>]*property="article:modified_time")[^>]*content=")[^"]*(")/, `$1${modifiedDate}$2`);
   html = html.replace(

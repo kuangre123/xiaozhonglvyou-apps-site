@@ -40,12 +40,12 @@ test("CTR & conversion 2026-11-18 updater is idempotent across all six target pa
 
 test("all seven newly optimized SERP pages keep compliant titles, descriptions, and synchronized FAQs", async () => {
   const expectedTitles = new Map([
-    ["gif-maker.html", "GIF Maker & Editor for iPhone: Video, Live Photo ($0.99)"],
-    ["best-gif-maker-apps-iphone.html", "Best iPhone GIF Maker Apps (2026): Free vs $0.99 No-Sub"],
-    ["mac-screen-privacy.html", "Mac Privacy Screen App: Hide Windows & Peek Alerts (Free)"],
+    ["gif-maker.html", "GIF Maker App for iPhone: Video & Live Photo to GIF"],
+    ["best-gif-maker-apps-iphone.html", "Best GIF Maker Apps for iPhone (2026)"],
+    ["mac-screen-privacy.html", "Mac Privacy Screen App: Hide Windows When Sharing"],
     ["gif-not-animating-guide.html", "GIF Not Animating on iPhone or Chat? 4 Quick Checks"],
-    ["cycling-speed-calculator.html", "Cycling Speed, Time & Distance Calculator (km/mph + Breaks)"],
-    ["automatic-bike-ride-tracker-iphone.html", "Auto Bike Ride Tracker for iPhone (With or Without Watch)"],
+    ["cycling-speed-calculator.html", "Cycling Speed Calculator: Speed, Time & Distance"],
+    ["automatic-bike-ride-tracker-iphone.html", "How to Track Bike Rides Automatically on iPhone"],
     ["seedance-ai-tools.html", "Seedance 2.5 Workflow Tools: Organize & Version AI Assets"]
   ]);
 
@@ -74,7 +74,7 @@ test("observation-window pages retain their committed titles without accidental 
     ["cycling-speed-calculator-cn.html", "骑行时间、距离与平均速度计算器：公里与英里 | CrazyAIAgent"],
     ["mac-screen-privacy-cn.html", "Mac 共享屏幕隐藏通知与防窥指南 | CrazyAIAgent"],
     ["voice-camera-translator-guide.html", "How to Translate a Menu on iPhone: Camera & Photos"],
-    ["best-travel-translator-apps-iphone.html", "Best Translator Apps for Travel on iPhone: 3 Compared"]
+    ["best-travel-translator-apps-iphone.html", "Best Translator Apps for Travel on iPhone (2026)"]
   ]);
 
   for (const [file, expectedTitle] of frozenTitles) {

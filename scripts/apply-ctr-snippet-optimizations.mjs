@@ -187,12 +187,12 @@ const pages = [
   },
   {
     file: "iphone-storage-cleanup-guide.html",
-    title: "How to Clean Up iPhone Photo Storage for Free | 2026 Guide",
+    title: "iPhone Storage Full? What to Delete First",
     description: "Clean up iPhone photo storage for free: check storage, merge duplicates, review videos and screenshots, and avoid iCloud deletion mistakes.",
     modifiedDate: "2026-10-20",
     modifiedDateLabel: "October 20, 2026",
     article: {
-      headline: "How to Clean Up iPhone Photo Storage for Free | 2026 Guide",
+      headline: "iPhone Storage Full? What to Delete First",
       description: "Clean up iPhone photo storage for free: check storage, merge duplicates, review videos and screenshots, and avoid iCloud deletion mistakes.",
       dateModified: "2026-10-20"
     },
@@ -209,11 +209,11 @@ const pages = [
     },
     headline: [
       "How to Clean Up iPhone Photo Storage for Free",
-      "How to Clean Up iPhone Photo Storage for Free | 2026 Guide"
+      "iPhone Storage Full? What to Delete First"
     ],
     h1: [
       "Free up iPhone photo storage. Review first.",
-      "How to clean up iPhone photo storage for free."
+      "iPhone storage full: what to delete first"
     ],
     questions: [
       {
@@ -315,12 +315,12 @@ const pages = [
   },
   {
     file: "iphone-photo-cleaner-comparison.html",
-    title: "Best Photo Cleaner App for iPhone: 3 Compared (2026)",
+    title: "Best Photo Cleaner Apps for iPhone (2026): 3 Compared",
     ...photoCleanerComparisonUpdate,
     headline: [
       "Best iPhone Photo Cleaner Apps: 2026 Comparison",
       "Best iPhone Photo Cleaner Apps: 3 Compared (2026)",
-      "Best Photo Cleaner App for iPhone: 3 Compared (2026)"
+      "Best Photo Cleaner Apps for iPhone (2026): 3 Compared"
     ],
     h1: [
       "Compare the best iPhone photo cleaner apps for 2026.",
@@ -328,7 +328,7 @@ const pages = [
       "Compare 3 iPhone photo cleaner apps.",
       "Compare AI Cleaning, Cleanup, and Cleaner Kit.",
       "3 iPhone photo cleaner apps compared.",
-      "The best photo cleaner app for iPhone depends on your cleanup job."
+      "Best photo cleaner apps for iPhone, compared"
     ],
     replacements: [
       {
@@ -343,13 +343,13 @@ const pages = [
   },
   {
     file: "iphone-photo-cleaner.html",
-    title: "Photo Cleaner for iPhone | Find Duplicates &amp; Free Space",
-    description: "Photo cleaner for iPhone that finds duplicate and similar photos, screenshots, blurry shots, and large files. Review first, then free up space safely.",
+    title: "iPhone Photo Cleaner App: Find Duplicates &amp; Free Space",
+    description: "AI Cleaning finds duplicate and similar photos, screenshots, blurry shots and large videos on iPhone. Review before you delete. Photos stay on your device.",
     modifiedDate: "2026-10-20",
     modifiedDateLabel: "October 20, 2026",
     article: {
-      headline: "Photo Cleaner for iPhone | Find Duplicates & Free Space",
-      description: "Photo cleaner for iPhone that finds duplicate and similar photos, screenshots, blurry shots, and large files. Review first, then free up space safely.",
+      headline: "iPhone Photo Cleaner App: Find Duplicates & Free Space",
+      description: "AI Cleaning finds duplicate and similar photos, screenshots, blurry shots and large videos on iPhone. Review before you delete. Photos stay on your device.",
       dateModified: "2026-10-20"
     },
     autoArticleWordCount: true,
@@ -357,7 +357,7 @@ const pages = [
       "iPhone Photo Cleaner with AI Classification",
       "AI Photo Cleaner for iPhone",
       "Photo Cleaner for iPhone: Find Duplicates and Free Space",
-      "Photo Cleaner for iPhone | Find Duplicates & Free Space"
+      "iPhone Photo Cleaner App: Find Duplicates & Free Space"
     ],
     questions: [
       {
@@ -405,29 +405,29 @@ const pages = [
   },
   {
     file: "private-ai-photo-cleaner.html",
-    title: "Private AI Photo Cleaner for iPhone | No Uploads (2026)",
-    description: "On-device AI finds duplicates and 9 photo categories with no photo uploads. App Store says Data Not Collected. Free download; optional Pro subscription.",
+    title: "Are Photo Cleaner Apps Safe? 5 Privacy Checks",
+    description: "Before giving a cleaner app your photo library, check five things: on-device AI, uploads, the App Store privacy label, tracking SDKs and deletion control.",
     headline: [
       "Private AI Photo Cleaner for iPhone",
-      "Private AI Photo Cleaner for iPhone | No Uploads (2026)"
+      "Are Photo Cleaner Apps Safe? 5 Privacy Checks"
     ],
     h1: [
       "Private AI photo cleanup should start on the iPhone.",
       "Clean iPhone photos with on-device AI and no uploads.",
-      "Private iPhone photo cleaning. No uploads."
+      "Are photo cleaner apps safe? 5 checks before you grant access"
     ]
   },
   {
     file: "gif-maker.html",
-    title: "GIF Maker &amp; Editor for iPhone: Video, Live Photo ($0.99)",
-    description: "Make and edit GIFs on iPhone from video, Live Photos, or pictures. Adjust per-frame timing, captions, reverse, and boomerang on-device. $0.99, no watermark.",
+    title: "GIF Maker App for iPhone: Video &amp; Live Photo to GIF",
+    description: "GIFmaker turns videos, photos and Live Photos into GIFs on iPhone, with per-frame timing, captions, reverse and boomerang.",
     keywords: "GIF maker app, GIF editor for iPhone, GIF maker app for iPhone, iPhone GIF maker, video GIF maker for iPhone, GIF maker from photos, animated GIF maker, on-device GIF editor",
     modifiedDate: gifmakerRelease.checkedDate,
     modifiedDateLabel: gifmakerCheckedDateLabel(),
     webPage: {
       "@id": "https://www.xiaozhonglvyou.com/gif-maker.html#page",
-      name: "GIF Maker & Editor for iPhone: Video, Live Photo ($0.99)",
-      description: "Make and edit GIFs on iPhone from video, Live Photos, or pictures. Adjust per-frame timing, captions, reverse, and boomerang on-device. $0.99, no watermark.",
+      name: "GIF Maker App for iPhone: Video & Live Photo to GIF",
+      description: "GIFmaker turns videos, photos and Live Photos into GIFs on iPhone, with per-frame timing, captions, reverse and boomerang.",
       dateModified: gifmakerRelease.checkedDate
     },
     softwareApplication: {
@@ -466,7 +466,7 @@ const pages = [
       "Make GIFs from video and Live Photos on iPhone.",
       "Turn videos and Live Photos into GIFs on iPhone.",
       "Free GIF maker app for iPhone.",
-      "Make and edit GIFs on iPhone from video or Live Photos."
+      "Make GIFs on iPhone from videos, photos and Live Photos"
     ],
     replacements: [
       {
@@ -685,7 +685,7 @@ const pages = [
     h1: [
       "Automatic cycling workout tracking, even when you forget to start.",
       "HappyRide records the rides you forget to start.",
-      "Free bike ride tracker app for iPhone. No Start button."
+      "HappyRide tracks your rides automatically"
     ]
   },
   {
@@ -723,7 +723,7 @@ const pages = [
       "Track a bike ride without pressing Start.",
       "Set up automatic bike ride tracking in 4 steps.",
       "Automatic bike ride tracking. No Start button.",
-      "Track a bike ride on iPhone automatically in 4 steps."
+      "How to track bike rides automatically on iPhone"
     ]
   },
   {
@@ -781,7 +781,7 @@ const pages = [
       "3 best travel translator apps for iPhone, compared.",
       "3 best translator apps for travel, compared.",
       "Best translator apps for iPhone, compared.",
-      "Best translator apps for travel on iPhone."
+      "Best translator apps for travel on iPhone"
     ],
     replacements: [
       {
@@ -1180,7 +1180,7 @@ const pages = [
     h1: [
       "Hide sensitive Mac windows in shared spaces.",
       "Choose the right Mac screen privacy app.",
-      "Mac privacy screen app. Hide sensitive windows."
+      "Keep private windows hidden on your Mac"
     ]
   },
   {

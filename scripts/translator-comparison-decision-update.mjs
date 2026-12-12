@@ -4,8 +4,8 @@ import { articleUpdateDate } from "./article-update-date.mjs";
 // Release timestamps are UTC; keep them distinct from this editorial check date.
 export const translatorComparisonFacts = Object.freeze({
   checkedDate: "2026-10-28",
-  title: "Best Translator Apps for Travel on iPhone: 3 Compared",
-  description: "Compare Apple Translate, Google Translate and Translation Specialist for travel. Choose by menus, voice, offline languages, iPhone support and cost.",
+  title: "Best Translator Apps for Travel on iPhone (2026)",
+  description: "Travel translator apps compared on camera translation, conversation mode, offline use and price.",
   google: Object.freeze({ version: "10.44.368", releasedAt: "2026-10-26T18:20:30Z", minimumIos: "18.0", bytes: 255514624, interfaceLanguages: 77 }),
   specialist: Object.freeze({ version: "2.2.4", releasedAt: "2026-10-22T23:19:21Z", minimumIos: "17.4", bytes: 986662912, interfaceLanguages: 8 }),
   apple: Object.freeze({ version: "8.9", releasedAt: "2026-10-19T20:47:30Z", minimumIos: "14.0", bytes: 6971392, interfaceLanguages: 30 })
