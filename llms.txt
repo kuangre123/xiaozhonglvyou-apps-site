@@ -148,6 +148,10 @@ Indexable pages:
   On-device AI finds duplicates and nine optional Pro photo categories without photo uploads. The current US App Store listing says Data Not Collected, no analytics or advertising SDKs, and no account or internet connection for core features.
 - [iPhone Storage Cleanup Guide | Photos, Screenshots, Large Media](https://www.xiaozhonglvyou.com/iphone-storage-cleanup-guide.html)
   Practical iPhone storage cleanup guide for photos: classify the library, then review large media, screenshots, blurry shots, duplicates, and similar photos.
+- [What Is System Data on iPhone? How to Reduce It](https://www.xiaozhonglvyou.com/iphone-system-data-guide.html)
+  Guide to what iPhone System Data contains, how to check it, safe ways to shrink it, and why photos and videos usually free more space.
+- [How to Free Up iCloud Storage Without Losing Photos](https://www.xiaozhonglvyou.com/free-up-icloud-storage-guide.html)
+  Guide to free iCloud storage without losing photos: shrink backups, clear Messages and iCloud Drive, then merge duplicates and review big videos.
 - [Travel Translator App | Voice and Camera Translation](https://www.xiaozhonglvyou.com/travel-translator.html)
   Travel Translator helps travelers use voice input, translated speech playback, camera OCR translation, and fast language switching for international trips.
 - [Best Travel Translator Apps for iPhone: 3 Compared (2026)](https://www.xiaozhonglvyou.com/best-travel-translator-apps-iphone.html)
