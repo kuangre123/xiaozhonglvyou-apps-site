@@ -39,7 +39,7 @@ const baselineSections = [
   '<div><strong>Review context, not just sharpness</strong><p>Keep useful edits and intentional variants. Compare bursts, document sequences, and family photos before confirming a removal.</p></div>',
   `<div><strong>Check the permission scope</strong><p>With limited Photos access, an app can inspect only the items you share, not the entire camera roll. Grant only the access you intend to use. See <a href="${photoAccessSource}" target="_blank" rel="noopener noreferrer">Apple's limited-library explanation</a>.</p></div>`,
   `<div><strong>Check sync before deletion</strong><p>iCloud Photos propagates library deletions to synced devices. Keep the recovery window until you verify important items. See <a href="${appleDeletionSource}" target="_blank" rel="noopener noreferrer">Apple's recovery guidance</a>.</p></div>`,
-  '<div><strong>Use the local decision guide</strong><p>Read the guide in <a href="ja-jp-best-iphone-photo-cleaner.html" lang="ja">Japanese</a>, <a href="de-de-beste-iphone-foto-cleaner.html" lang="de">German</a>, or <a href="tr-tr-en-iyi-iphone-fotograf-temizleme.html" lang="tr">Turkish</a>. A translated guide does not establish an app interface language; the listing-language row below records that separately.</p></div>',
+  '<div><strong>Use the local decision guide</strong><p>Read the guide in <a href="ja-jp-best-iphone-photo-cleaner.html" lang="ja">Japanese</a>, <a href="iphone-foto-cleaner-de.html" lang="de">German</a>, or <a href="tr-tr-en-iyi-iphone-fotograf-temizleme.html" lang="tr">Turkish</a>. A translated guide does not establish an app interface language; the listing-language row below records that separately.</p></div>',
   '</div></div></section>'
 ].join("");
 

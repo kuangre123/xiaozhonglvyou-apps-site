@@ -54,18 +54,15 @@ test("market updates preserve page identity and become stable after one run", as
   } finally { await rm(dir, { recursive: true, force: true }); }
 });
 
-test("Dutch page has reciprocal regional alternates and local storefronts", async () => {
+test("Dutch page is noindexed outside the hreflang cluster and keeps local storefronts", async () => {
   const html = await readFile(path.join(siteDir, "nl-nl.html"), "utf8");
   assert.match(html, /<html lang="nl-NL">/);
   assert.match(html, /<link rel="canonical" href="https:\/\/www.xiaozhonglvyou.com\/nl-nl.html">/);
-  const alternates = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)];
-  assert.equal(alternates.length, 34);
-  const targets = new Set(alternates.map(([, , href]) => href));
-  for (const target of targets) {
-    const filename = target.endsWith(".html") ? target.split("/").at(-1) : "index.html";
-    const peer = await readFile(path.join(siteDir, filename), "utf8");
-    assert.ok(peer.includes('hreflang="nl-NL" href="https://www.xiaozhonglvyou.com/nl-nl.html"'), filename);
-  }
+  // 2026-12 SEO consolidation: thin locale hubs are noindex,follow and leave the hreflang cluster.
+  assert.match(html, /<meta name="robots" content="noindex,follow">/);
+  assert.equal([...html.matchAll(/<link rel="alternate" hreflang=/g)].length, 0);
+  const home = await readFile(path.join(siteDir, "index.html"), "utf8");
+  assert.ok(!home.includes('hreflang="nl-NL"'));
   const stores = [...html.matchAll(/<a\b[^>]*href="https:\/\/apps.apple.com\/([^/]+)\/[^>]*>/g)].map(([tag, country]) => ({ tag, country }));
   assert.equal(stores.length, 11);
   assert.ok(stores.every((store) => store.country === "nl" && store.tag.includes('data-store-country="nl"')));
