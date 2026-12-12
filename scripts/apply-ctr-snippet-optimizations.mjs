@@ -168,99 +168,6 @@ const pages = [
     ]
   },
   {
-    file: "best-iphone-photo-cleaner-app.html",
-    title: "Free iPhone Photo Cleaner App: One Free Cleanup (2026)",
-    description: "AI Cleaning is free to download. Its one free cleanup action can include multiple selected items; more cleanup actions and nine AI categories require Pro.",
-    keywords: "free photo cleaner app for iPhone, free iPhone photo cleaner app, photo cleaner free limit, iPhone photo cleaner free vs paid, Live Photo cleanup iPhone, burst photo cleanup",
-    modifiedDate: "2026-10-03",
-    modifiedDateLabel: "October 3, 2026",
-    article: {
-      headline: "Free iPhone Photo Cleaner App: One Free Cleanup (2026)",
-      description: "AI Cleaning is free to download. Its one free cleanup action can include multiple selected items; more cleanup actions and nine AI categories require Pro.",
-      dateModified: "2026-10-03"
-    },
-    autoArticleWordCount: true,
-    headline: [
-      "How to Choose an iPhone Photo Cleaner (2026 Guide)",
-      "Best iPhone Photo Cleaner App? 9 AI Categories (2026)",
-      "iPhone Photo Cleaner: Free Download and Optional AI (2026)",
-      "Free Photo Cleaner App for iPhone: Free vs Pro (2026)",
-      "Free Photo Cleaner App for iPhone | Free vs Pro (2026)",
-      "Free iPhone Photo Cleaner App: One Free Cleanup (2026)"
-    ],
-    h1: [
-      "Free photo cleaner app for iPhone. Review first.",
-      "Free iPhone photo cleaner app: know the limit first."
-    ],
-    questions: [
-      {
-        names: ["Is there a free photo cleaner app for iPhone?", "What does the free version of AI Cleaning include?"],
-        answer: "AI Cleaning is free to download. Free users get one successful in-app cleanup action across eligible tools, not one per screen; the action may include multiple selected items. Further gated cleanup actions and the nine Auto-Categorize AI categories require Pro. Review selections before confirming, and check your local App Store for current prices."
-      },
-      {
-        names: ["Does AI Cleaning upload my library for AI classification?"],
-        answer: "The developer says photo analysis runs on the iPhone and nothing is uploaded. Apple's App Store privacy label reports Data Not Collected; Apple says this developer-provided disclosure has not been verified by Apple. See the private AI cleaner evidence guide."
-      },
-      {
-        names: ["Does AI Cleaning collect or upload photo data?"],
-        answer: "The developer says photo analysis runs on the iPhone and nothing is uploaded. Apple's App Store privacy label reports Data Not Collected; Apple says this developer-provided disclosure has not been verified by Apple."
-      }
-    ],
-    replacements: [
-      {
-        label: "free cleaner hero summary",
-        from: ["<p class=\"hero-summary\">AI Cleaning is free to download for iPhone. Review duplicate and similar photos before deleting; optional Pro adds 9 on-device AI categories.</p>"],
-        to: "<p class=\"hero-summary\">Free to download, with one successful in-app cleanup action. More gated cleanup actions and 9 AI photo categories require Pro.</p>"
-      },
-      {
-        label: "free cleaner product facts intro",
-        from: ["<p>These product facts come from the current US App Store listing, including its pricing and privacy disclosures.</p>"],
-        to: "<p>AI Cleaning is free to install. The app's free cleanup allowance is limited; Pro unlocks additional gated actions and nine AI categories. Subscription prices vary by App Store storefront.</p>"
-      },
-      {
-        label: "free cleaner cost row",
-        from: ["<div role=\"row\"><span role=\"cell\">Cost</span> <span role=\"cell\">Free download; optional monthly and yearly subscriptions</span> <span role=\"cell\">You can install before deciding whether Pro classification fits your library.</span></div>"],
-        to: "<div role=\"row\"><span role=\"cell\">Free allowance</span> <span role=\"cell\">One successful in-app cleanup action; more gated actions require Pro</span> <span role=\"cell\">One action can cover multiple selected items; it is not one free photo per tap.</span></div>"
-      },
-      {
-        label: "free cleaner standout row",
-        from: ["<div role=\"row\"><span role=\"cell\">Standout feature</span> <span role=\"cell\">9 Pro AI categories plus review-first cleanup groups</span> <span role=\"cell\">Documents and memories can be separated from likely cleanup candidates.</span></div>"],
-        to: "<div role=\"row\"><span role=\"cell\">New cleanup tools</span> <span role=\"cell\">Private Vault, Live Photo Slimming, and Burst Cleanup</span> <span role=\"cell\">Keep private items separate, remove a Live Photo's motion clip, or review burst shots.</span></div>"
-      },
-      {
-        label: "free cleaner privacy row",
-        from: ["<div role=\"row\"><span role=\"cell\">Privacy</span> <span role=\"cell\">On-device AI; App Store label says Data Not Collected</span> <span role=\"cell\">Photo analysis is described as local, with no account or upload required for core features.</span></div>"],
-        to: "<div role=\"row\"><span role=\"cell\">Privacy</span> <span role=\"cell\">On-device AI; developer-reported App Store label says Data Not Collected</span> <span role=\"cell\">Apple states that this privacy disclosure is developer-provided and has not been verified by Apple.</span></div>"
-      },
-      {
-        label: "free cleaner intent answer",
-        from: ["<div role=\"row\"><span role=\"cell\">\"free photo cleaner app\"</span> <span role=\"cell\">This decision guide</span> <span role=\"cell\">Choose an app that classifies first, then helps review cleanup groups.</span></div>"],
-        to: "<div role=\"row\"><span role=\"cell\">\"free photo cleaner app\"</span> <span role=\"cell\">This decision guide</span> <span role=\"cell\">Compare the free cleanup allowance with Pro limits before installing.</span></div>"
-      },
-      {
-        label: "free cleaner FAQ allowance",
-        from: ["<details open><summary>Is there a free photo cleaner app for iPhone?</summary><p>Yes. AI Cleaning is free to download from the App Store for iPhone. It includes optional monthly and yearly subscriptions for Pro features, so free download does not mean every feature is free.</p></details>"],
-        to: "<details open><summary>What does the free version of AI Cleaning include?</summary><p>AI Cleaning is free to download. Free users get one successful in-app cleanup action across eligible tools, not one per screen; the action may include multiple selected items. Further gated cleanup actions and the nine Auto-Categorize AI categories require Pro. Review selections before confirming, and check your local App Store for current prices.</p></details>"
-      },
-      {
-        label: "free cleaner privacy FAQ evidence",
-        from: [
-          "<p>The current App Store listing says AI computation runs on the iPhone, nothing is uploaded, and the privacy label is Data Not Collected. See the <a href=\"private-ai-photo-cleaner.html\">private AI cleaner evidence guide.</a></p>",
-          "<p>The developer says photo analysis runs on the iPhone and nothing is uploaded. Apple's App Store privacy label says Data Not Collected, but Apple notes that this developer-provided disclosure has not been verified by Apple. See the <a href=\"private-ai-photo-cleaner.html\">private AI cleaner evidence guide.</a></p>"
-        ],
-        to: "<p>The developer says photo analysis runs on the iPhone and nothing is uploaded. Apple's App Store privacy label reports Data Not Collected; Apple says this developer-provided disclosure has not been verified by Apple. See the <a href=\"private-ai-photo-cleaner.html\">private AI cleaner evidence guide.</a></p>"
-      },
-      {
-        label: "free cleaner privacy FAQ duplicate",
-        from: [
-          "<p>The App Store listing says every AI computation runs on the iPhone, nothing is uploaded, and the app privacy label is Data Not Collected.</p>",
-          "<p>The developer says photo analysis runs on the iPhone and nothing is uploaded. Apple's App Store privacy label says Data Not Collected; Apple notes this developer-provided disclosure has not been verified by Apple.</p>"
-        ],
-        to: "<p>The developer says photo analysis runs on the iPhone and nothing is uploaded. Apple's App Store privacy label reports Data Not Collected; Apple says this developer-provided disclosure has not been verified by Apple.</p>"
-      }
-    ]
-  },
-  {
     file: "duplicate-photo-cleaner-guide.html",
     title: "Duplicate Photo Cleaner for iPhone | Free &amp; Similar Photos",
     description: "Start with iPhone's free Duplicates tool, then use a duplicate photo cleaner for similar photos. Compare the best copy and review before deleting.",
@@ -425,11 +332,11 @@ const pages = [
     ],
     replacements: [
       {
-        label: "route free-use intent to decision guide",
+        label: "route free-use intent to free cleanup allowance",
         from: [
           "The better fit depends on whether you value a focused photo workflow or an all-in-one storage utility.</p></div>"
         ],
-        to: "The better fit depends on whether you value a focused photo workflow or an all-in-one storage utility.</p><p>Looking for a free-use allowance before choosing? Read our <a href=\"best-iphone-photo-cleaner-app.html\">free iPhone photo cleaner guide</a>; this page compares three apps side by side.</p></div>"
+        to: "The better fit depends on whether you value a focused photo workflow or an all-in-one storage utility.</p><p>Looking for a free-use allowance before choosing? See the <a href=\"iphone-photo-cleaner.html#photo-cleaner-free-allowance\">AI Cleaning free cleanup allowance</a>; this page compares three apps side by side.</p></div>"
       },
       ...photoCleanerComparisonUpdate.replacements
     ]
@@ -1777,7 +1684,6 @@ async function updatePage(siteDir, page) {
   if (page.file === "iphone-storage-cleanup-guide.html") html = updateStorageGuide(html);
   if (page.file === "best-travel-translator-apps-iphone.html") html = updateTranslatorComparison(html);
   if (["screen-sharing-privacy-guide.html", "mac-screen-privacy-cn.html"].includes(page.file)) html = updateMacPrivacyTask(html, page.file);
-  if (page.file === "best-iphone-photo-cleaner-app.html") html = updateFreeCleanerTask(html);
   html = updateSearchLandingPage(html, page.file);
   if (html !== original) await writeFile(filePath, html, "utf8");
   return html !== original;
