@@ -50,14 +50,14 @@ test("CTR & conversion 2026-11-27 updater is idempotent across targeted and prel
 
 test("Round 2 SERP-optimized product, tool, and guide pages keep compliant metadata and FAQs", async () => {
   const expectedTitles = new Map([
-    ["gif-maker-online.html", "Free GIF Maker Online: Video, Photos & Resize (No Upload)"],
-    ["image-compressor.html", "Free Image Compressor & Resizer: JPG, PNG, WebP (Local)"],
+    ["gif-maker-online.html", "Free Online GIF Maker and Resizer"],
+    ["image-compressor.html", "Free Image Compressor & Resizer (JPG, PNG, WebP)"],
     ["tools.html", "Free Browser Tools: Image Compressor, GIF Maker & Cycling"],
     ["gif-reduce-file-size-guide.html", "How to Make a GIF Smaller: Reduce Size by Frames & Width"],
     ["gif-frame-rate-size-guide.html", "Video to GIF Settings: Best Frame Rate (4–12 fps) & Size"],
-    ["travel-translator.html", "iPhone Travel Translator: Voice, Menu OCR & Offline (Free)"],
-    ["happyride-auto-ride-tracker.html", "Free Auto Bike Ride Tracker for iPhone: No Start Button"],
-    ["twopic-dual-camera.html", "TwoPic Dual Camera App for iPhone: Front & Back ($0.99)"]
+    ["travel-translator.html", "Travel Translator App for iPhone: Voice & Camera"],
+    ["happyride-auto-ride-tracker.html", "HappyRide: Auto Bike Ride Tracker for iPhone & Watch"],
+    ["twopic-dual-camera.html", "Dual Camera App for iPhone: Front & Back at Once"]
   ]);
 
   for (const [file, expectedTitle] of expectedTitles) {

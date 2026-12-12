@@ -1,7 +1,7 @@
 const appleDeletionSource = "https://support.apple.com/en-us/104967";
 const appleDuplicateSource = "https://support.apple.com/en-us/102260";
 const photoAccessSource = "https://developer.apple.com/documentation/PhotoKit/delivering-an-enhanced-privacy-experience-in-your-photos-app";
-const description = "Compare AI Cleaning, Cleanup, and Cleaner Kit with Apple Photos as a free baseline: duplicates, similar photos, free limits, privacy, and iCloud deletion.";
+const description = "AI Cleaning, Cleanup and Cleaner Kit compared on duplicates, free limits, privacy and price, with Apple Photos as the free baseline.";
 
 const previousFaqs = [
   ["Which iPhone photo cleaner is best for AI photo classification?", "AI Cleaning is the strongest fit of these three when the priority is classifying a library into practical categories before cleanup. It groups documents, receipts, invoices, ID cards, food, plants, animals, restaurants, and group photos using on-device analysis, then keeps deletion under user review."],

@@ -47,7 +47,7 @@ test("Inkstone shares its branded image and identifies the real app screenshot",
 });
 
 test("Inkstone explains export choices without promising a portable linked vault", () => {
-  assert.match(html, /<title>Inkstone Notes: Markdown Files on iPhone<\/title>/);
+  assert.match(html, /<title>Markdown Notes App for iPhone: Plain Files in iCloud<\/title>/);
   assert.match(html, /rel="canonical" href="https:\/\/www\.xiaozhonglvyou\.com\/inkstone-markdown-notes\.html"/);
   const section = html.match(/<section\b[^>]*id="inkstone-export-options"[^>]*>(.*?)<\/section>/s)?.[1];
   assert.ok(section, "export workflow has a stable section anchor");

@@ -1,8 +1,8 @@
 // Keep the established guide URL and native workflows; add a directly usable browser route.
 export const gifGuideBrowserUpdate = Object.freeze({
-  title: "How to Make a GIF on iPhone: 3 Ways (Photos & Video)",
-  description: "Make a GIF on iPhone with a free browser tool or Shortcuts. Compare photo, video and Live Photo workflows, then save and check the animated .gif file.",
-  heading: "Make a GIF on iPhone from photos or video.",
+  title: "How to Make a GIF on iPhone in 5 Steps",
+  description: "Turn a video or Live Photo into a GIF on iPhone, with and without an app, and keep the file small enough to send.",
+  heading: "How to make a GIF on iPhone",
   date: "2026-10-28"
 });
 

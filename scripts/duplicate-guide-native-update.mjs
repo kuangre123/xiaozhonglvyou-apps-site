@@ -8,8 +8,8 @@ const link = (url, label) => `<a href="${url}" target="_blank" rel="noopener nor
 export function updateDuplicateGuide(html, file) {
   if (!files.includes(file)) throw new Error("Expected a duplicate photo guide");
   const zh = file.endsWith("-cn.html");
-  const title = zh ? "iPhone 重复照片怎么删除：系统合并与重复项目不显示" : "Remove Duplicate Photos on iPhone: Merge & Missing Album";
-  const description = zh ? "用 iPhone 自带照片 App 免费合并重复照片，按系统版本找到入口并核对要保留的原件；了解重复项目不显示的原因、充电锁屏检测、等待时间，以及相似照片如何分组复查和云端同步的注意事项。" : "Use Apple Photos to merge duplicate pictures for free. Find Duplicates, learn why the album may be missing, and review similar photos separately.";
+  const title = zh ? "iPhone 重复照片怎么删除：系统合并与重复项目不显示" : "How to Delete Duplicate Photos on iPhone (2026)";
+  const description = zh ? "用 iPhone 自带照片 App 免费合并重复照片，按系统版本找到入口并核对要保留的原件；了解重复项目不显示的原因、充电锁屏检测、等待时间，以及相似照片如何分组复查和云端同步的注意事项。" : "Use the built-in Duplicates album first, then an app for similar shots. Step-by-step, with what to keep and what is safe to delete.";
   const escape = (text) => text.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escape(title)}</title>`);
   for (const [attribute, name, value] of [["name", "description", description], ["property", "og:title", title], ["property", "og:description", description], ["name", "twitter:title", title], ["name", "twitter:description", description]]) {

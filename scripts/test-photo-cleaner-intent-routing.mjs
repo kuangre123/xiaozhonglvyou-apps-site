@@ -16,8 +16,8 @@ test("photo cleaner comparison owns comparison intent and routes free-use intent
   assert.ok(!comparisonKeywords.includes("free photo cleaner app"));
 
   const html = await readFile(path.join(siteDir, "iphone-photo-cleaner-comparison.html"), "utf8");
-  assert.ok(html.includes("<title>Best Photo Cleaner App for iPhone: 3 Compared (2026)</title>"));
-  assert.ok(html.includes("<h1>The best photo cleaner app for iPhone depends on your cleanup job.</h1>"));
+  assert.ok(html.includes("<title>Best Photo Cleaner Apps for iPhone (2026): 3 Compared</title>"));
+  assert.ok(html.includes("<h1>Best photo cleaner apps for iPhone, compared</h1>"));
   const quickAnswer = html.match(/<section[^>]*id="key-answer"[^>]*>[\s\S]*?<\/section>/)?.[0];
 
   assert.ok(quickAnswer, "comparison page is missing its quick-answer section");
