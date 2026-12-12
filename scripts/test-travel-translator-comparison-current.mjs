@@ -29,12 +29,12 @@ function countVisibleWords(value) {
 }
 
 test("translator comparison retains its target intent and synchronized update date", () => {
-  assert.ok(html.includes(`<title>Best Translator Apps for Travel on iPhone: 3 Compared</title>`));
+  assert.ok(html.includes(`<title>Best Translator Apps for Travel on iPhone (2026)</title>`));
   assert.ok(html.includes('rel="canonical" href="https://www.xiaozhonglvyou.com/best-travel-translator-apps-iphone.html"'));
   assert.ok(html.includes('Updated <time datetime="2026-10-28">October 28, 2026</time>'));
   assert.ok(html.includes('article:modified_time" content="2026-10-28"'));
   assert.equal(article.dateModified, "2026-10-28");
-  assert.equal(article.headline, "Best Translator Apps for Travel on iPhone: 3 Compared");
+  assert.equal(article.headline, "Best Translator Apps for Travel on iPhone (2026)");
 });
 
 test("comparison reflects current official store facts without conflating language counts", () => {

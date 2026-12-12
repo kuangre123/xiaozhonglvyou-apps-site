@@ -68,8 +68,8 @@ function updateJsonLd(html, mutator) {
 export function updateTravelTranslator(original) {
   const file = "travel-translator.html";
   if (!original.includes(`<link rel="canonical" href="${origin}/${file}">`)) throw new Error(`Unexpected ${file} canonical`);
-  const title = "iPhone Travel Translator: Voice, Menu OCR & Offline (Free)";
-  const description = "Translate speech, menus, and signs on iPhone with voice, camera OCR, live interpretation, and core offline pairs. Free to download — review limits first.";
+  const title = "Travel Translator App for iPhone: Voice & Camera";
+  const description = "Translate menus, signs and conversations on your trip with voice and camera translation and ready-made travel phrases.";
   let html = setMetaAndTitle(original, { title, description });
   html = html.replace(/(<meta\b(?=[^>]*property="article:modified_time")[^>]*content=")[^"]*(")/, `$1${modifiedDate}$2`);
   html = html.replace(
@@ -91,8 +91,8 @@ export function updateTravelTranslator(original) {
 export function updateHappyRideProduct(original) {
   const file = "happyride-auto-ride-tracker.html";
   if (!original.includes(`<link rel="canonical" href="${origin}/${file}">`)) throw new Error(`Unexpected ${file} canonical`);
-  const title = "Free Auto Bike Ride Tracker for iPhone: No Start Button";
-  const description = "Free iPhone bike ride tracker that records qualifying rides automatically with no Start button. Saves GPS routes and Apple Health workouts on iOS & Watch.";
+  const title = "HappyRide: Auto Bike Ride Tracker for iPhone & Watch";
+  const description = "HappyRide detects rides, walks and runs on its own and saves them to Apple Health, so you never forget to press start.";
   let html = setMetaAndTitle(original, { title, description });
   html = updateJsonLd(html, (node) => {
     if (node["@type"] === "WebPage") {
@@ -106,8 +106,8 @@ export function updateHappyRideProduct(original) {
 export function updateTwoPicProduct(original) {
   const file = "twopic-dual-camera.html";
   if (!original.includes(`<link rel="canonical" href="${origin}/${file}">`)) throw new Error(`Unexpected ${file} canonical`);
-  const title = "TwoPic Dual Camera App for iPhone: Front & Back ($0.99)";
-  const description = "Record front and back iPhone cameras together with TwoPic. Picture-in-picture or split photo and video layouts. $0.99 upfront, no subscription. Check specs.";
+  const title = "Dual Camera App for iPhone: Front & Back at Once";
+  const description = "TwoPic records the front and back cameras at the same time, in picture-in-picture or split screen.";
   let html = setMetaAndTitle(original, { title, description });
   html = html.replace(
     /aria-label="Open TwoPic on App Store \(opens in a new tab\)">Open TwoPic on App Store<\/a>/,

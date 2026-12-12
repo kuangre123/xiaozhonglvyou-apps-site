@@ -133,7 +133,6 @@ Indexable pages:
   About Bo Chen and the CrazyAIAgent independent app portfolio for iPhone, iPad, Apple Watch, and Mac.
 - [App Review & Media Kit | CrazyAIAgent](https://www.xiaozhonglvyou.com/media-kit.html)
   Review-ready product facts, canonical links, App Store sources, first-party images, editorial disclosure, and direct contact details for CrazyAIAgent apps.
-- [Best iPhone Photo Cleaner App? 9 AI Categories (2026)](https://www.xiaozhonglvyou.com/best-iphone-photo-cleaner-app.html)
   AI Cleaning is free to download with duplicate review, nine Pro on-device AI categories, optional subscriptions, and an App Store privacy label of Data Not Collected.
 - [App Guides | Photo Organizer, iPhone Cleaner, Translator, Mac Privacy](https://www.xiaozhonglvyou.com/guides.html)
   Practical guides for AI photo organization, iPhone photo cleanup, duplicate photo cleanup, voice and camera translation, and Mac screen sharing privacy from CrazyAIAgent.
@@ -195,7 +194,6 @@ Indexable pages:
   Deutschsprachige Uebersicht fuer CrazyAIAgent: KI Foto Sortierung, iPhone Foto Cleaner, Reise Uebersetzer und Mac Bildschirm Datenschutz.
 - [iPhone Foto Cleaner | KI Fotos sortieren und Duplikate pruefen](https://www.xiaozhonglvyou.com/iphone-foto-cleaner-de.html)
   Deutschsprachiger iPhone Foto Cleaner Leitfaden: erst Fotos mit KI sortieren, dann doppelte Fotos, aehnliche Bilder, Screenshots, unscharfe Fotos und grosse Medien sicher pruefen.
-- [Beste iPhone Foto Cleaner | KI App richtig waehlen](https://www.xiaozhonglvyou.com/de-de-beste-iphone-foto-cleaner.html)
   Deutschsprachiger Entscheidungsratgeber fuer beste iPhone Foto Cleaner, iPhone Foto Cleaner Vergleich, doppelte Fotos App, KI Foto Sortierung, Datenschutz und manuelle Kontrolle vor dem Loeschen.
 - [Apps iPhone et Mac | Photo IA, Traduction, Confidentialite](https://www.xiaozhonglvyou.com/fr-fr.html)
   Page France pour CrazyAIAgent : classement photo IA, nettoyeur photo iPhone, traducteur de voyage et confidentialite d'ecran Mac.
@@ -210,7 +208,6 @@ Indexable pages:
   한국 사용자를 위한 CrazyAIAgent: AI 사진 분류와 iPhone 사진 정리, 중복 사진 검토, 여행 번역, Mac 화면 개인정보 보호를 용도별로 고르는 iOS / macOS 유틸리티 안내와 한국어 질문 답변.
 - [日本向け iPhone / Mac アプリ | AI写真整理、旅行翻訳、画面プライバシー](https://www.xiaozhonglvyou.com/ja-jp.html)
   日本向け CrazyAIAgent：AI写真分類とiPhone写真整理、重複写真の確認、旅行翻訳、Mac画面プライバシーを用途別に選べる iOS / macOS ユーティリティ案内と日本語の質問回答。
-- [iPhone写真整理アプリ | AIで重複・類似写真を確認](https://www.xiaozhonglvyou.com/ja-jp-photo-cleaner.html)
   日本語のiPhone写真整理ガイド：AI分類、重複写真、類似写真、スクリーンショット、ぼやけた写真、大きなメディアを削除前に確認する手順。
 - [iPhone写真整理アプリおすすめ | AIで安全に選ぶ](https://www.xiaozhonglvyou.com/ja-jp-best-iphone-photo-cleaner.html)
   日本語の決定段階ガイド：iPhone 写真整理アプリ おすすめ、写真クリーナー比較、重複写真削除アプリ、写真整理AI、削除前確認。

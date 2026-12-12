@@ -62,7 +62,7 @@ test("GIF guide explains preview, saving the generated result and actual sharing
 });
 
 test("output checks preserve GIF guide intent, video HowTo, FAQs, media and product price", () => {
-  assert.ok(html.includes("<title>How to Make a GIF on iPhone: 3 Ways (Photos &amp; Video)</title>"));
+  assert.ok(html.includes("<title>How to Make a GIF on iPhone in 5 Steps</title>"));
   assert.ok(html.includes(`<link rel="canonical" href="https://www.xiaozhonglvyou.com/${filename}">`));
   const article = nodes.find((node) => node["@type"] === "Article");
   assert.equal(article.datePublished, "2026-08-10");
