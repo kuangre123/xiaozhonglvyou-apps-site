@@ -164,6 +164,8 @@ Indexable pages:
   GIFmaker turns photos, videos, and Live Photos into GIFs with live preview, frame timing, text overlays, boomerang playback, and on-device editing.
 - [How to Make a Real GIF on iPhone in 5 Steps (2026)](https://www.xiaozhonglvyou.com/make-gif-on-iphone-guide.html)
   Five-step guide to turning video or a Live Photo into a portable GIF with frame timing, captions, playback controls, up to 1080px export, and on-device editing without an account or media uploads.
+- [How to Turn a Live Photo Into a GIF on iPhone](https://www.xiaozhonglvyou.com/live-photo-to-gif-guide.html)
+  Guide to turning a Live Photo into a real .gif: save it as a video and convert it free in the browser, or use GIFmaker for text, speed and size, plus why GIFs stop moving in chats.
 - [iPhone GIF 制作器｜照片、视频和 Live Photo 转 GIF](https://www.xiaozhonglvyou.com/gif-maker-cn.html)
   GIFmaker 中文产品页：照片、视频和 Live Photo 转 GIF，支持逐帧调速、文字、倒放、回旋循环和本机处理。
 - [Automatic Ride Tracker for iPhone & Apple Watch | HappyRide](https://www.xiaozhonglvyou.com/happyride-auto-ride-tracker.html)
