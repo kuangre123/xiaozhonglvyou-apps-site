@@ -26,6 +26,7 @@ export const articleKeywordsByFile = new Map([
   ["tr-tr-en-iyi-iphone-fotograf-temizleme.html", ["en iyi iPhone fotoğraf temizleme", "iPhone fotoğraf temizleme uygulaması", "yinelenen fotoğrafları silme", "yapay zeka fotoğraf düzenleme", "iPhone depolama temizleme", "AI Cleaning"]],
   ["tr-tr-photo-cleaner.html", ["iPhone fotoğraf temizleme", "iPhone fotoğraf düzenleme uygulaması", "yinelenen fotoğrafları silme", "benzer fotoğraflar", "yapay zeka fotoğraf düzenleme", "iPhone depolama alanı temizleme"]],
   ["private-ai-photo-cleaner.html", ["private AI photo cleaner", "on-device photo cleanup", "photo privacy iPhone", "no photo uploads", "duplicate photo review", "iPhone photo organization"]],
+  ["hide-window-screen-sharing-mac.html", ["hide window while screen sharing Mac", "share one window on Mac", "hide app during screen share Mac", "Zoom share one window Mac", "Teams share window Mac", "Mac desktop spaces screen sharing"]],
   ["screen-sharing-privacy-guide.html", ["how to hide notifications when screen sharing on Mac", "Mac hide notifications when sharing screen", "Mac screen sharing privacy", "share screen privacy settings Mac", "hide private windows Mac"]],
   ["seedance-ai-tools-cn.html", ["Seedance 2.5工具", "AI视频创作工具", "创作者素材整理", "AI照片分类", "重复素材清理", "旅行拍摄翻译"]],
   ["seedance-ai-tools.html", ["Seedance 2.5 tools", "AI creator tools", "AI video workflow", "photo organization for creators", "duplicate media cleanup", "travel translation for creators"]],
