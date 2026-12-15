@@ -253,6 +253,8 @@ Indexable pages:
   Six-step iPhone travel workflow for two-way voice translation, translated speech, camera OCR for menus and signs, continuous live interpretation, and tested offline support for core language pairs.
 - [Mac Screen Sharing Privacy Checklist: 6 Steps (2026)](https://www.xiaozhonglvyou.com/screen-sharing-privacy-guide.html)
   Six-step pre-meeting checklist for Mac screen recording permission, the narrowest shared source, private-window cleanup, protected apps, Presenting Mode, a test share, and deliberate post-meeting restoration.
+- [How to Hide a Window While Screen Sharing on Mac](https://www.xiaozhonglvyou.com/hide-window-screen-sharing-mac.html)
+  Guide to keeping private windows out of a Mac screen share: share one window from the menu bar, Zoom, Teams or Meet, move private apps to another desktop space, and prepare a full screen share.
 - [Privacy | CrazyAIAgent](https://www.xiaozhonglvyou.com/privacy.html)
   Privacy and permission notes for all nine apps, including Lele Health 2.1.0's optional Apple Health access and Cycle Care, Inkstone's iCloud Drive files, TwoPic's capture permissions, GIFmaker's on-device media editing, and HappyRide's motion and location access.
 - [Support | CrazyAIAgent](https://www.xiaozhonglvyou.com/support.html)
