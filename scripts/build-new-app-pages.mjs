@@ -104,64 +104,146 @@ const products = [
     ]
   },
   {
-    file: "lailemma-period-tracker-cn.html",
-    checkedAt: "2026-09-29",
-    historicalNote: "此页保留 2026 年 9 月 29 日核对的 2.0.7 版介绍。最新 Lele Health 2.1.0 日常健康与可选周期关怀介绍请见 English 页面。",
-    lang: "zh-CN",
-    ogLocale: "zh_CN",
-    title: "来了么 Laleme 经期记录与身体准备度 | 2.0.7",
-    description: "来了么（Laleme，曾用名 Lailemma）2.0.7 提供本机身体准备度估算，结合授权的 Apple 健康数据与周期阶段。中国大陆区可用性请核对商店。",
-    keywords: "来了么, Laleme, Lailemma, 经期记录, 排卵记录, 身体准备度, Apple 健康",
-    kicker: "经期记录 · iPhone 与 iPad",
-    heading: "来了么 Laleme：经期记录与身体准备度",
-    lead: "记录经期、排卵窗口和每日身体感受。2.0.7 会结合你授权的健康信号在本机估算身体准备度；来了么是 Laleme 的中文名称，旧名为 Lailemma。",
-    icon: "lailemma-icon.webp",
-    screenshots: [
-      { file: "lailemma-readiness-home.webp", alt: "来了么今日页面中的身体准备度卡片", caption: "开发者提供的中文截图：今日页展示本 App 估算的身体准备度。" },
-      { file: "lailemma-readiness-detail.webp", alt: "来了么健康页的身体准备度明细，包含睡眠、心率变异性和周期阶段", caption: "开发者提供的中文截图：睡眠、HRV 和周期阶段的贡献明细。" },
-      { file: "lailemma-readiness-snapshot.webp", alt: "来了么健康页中文截图，展示今日健康快照、周期体征图表和全部指标入口", caption: "开发者提供的中文截图：今日快照、周期图表与指标列表入口。" },
-      { file: "lailemma-readiness-all-metrics.webp", alt: "来了么全部指标中文列表，按生命体征、睡眠和活动分类", caption: "开发者提供的中文截图：Apple 健康中可用指标的分类列表。" }
-    ],
-    previewLabel: "2.0.7 已包含身体准备度",
-    status: "截至 2026 年 9 月 29 日，日本、德国、土耳其及美国 App Store 均显示 Laleme 2.0.7。截图由开发者提供，展示中文界面；中国大陆区是否可下载仍请按 Apple 账户地区核对。",
-    storeUrl: "https://apps.apple.com/us/app/id6775935474?uo=4",
-    storeProduct: "lailemma-period-fertility",
-    storeCountry: "us",
-    storeLabel: "查看 App Store 商品页",
-    appName: "Laleme - Health Tracker",
-    appCategory: "HealthApplication",
-    operatingSystem: "iOS, iPadOS",
-    softwareRequirements: "iOS 17.0 或更高版本",
-    softwareVersion: "2.0.7",
-    price: "0",
-    currency: "USD",
-    appDescription: "经期、排卵与症状记录应用。2.0.7 提供在本机估算的身体准备度，商店可用性依账户地区而异。",
-    alternate: { file: "lailemma-period-tracker.html", label: "English", lang: "en" },
-    sections: [
+    "file": "lailemma-period-tracker-cn.html",
+    "updatedAt": "2026-12-21",
+    "lang": "zh-CN",
+    "ogLocale": "zh_CN",
+    "title": "Lele Health（来了么）｜睡眠、活动、心率与日常健康记录",
+    "description": "Lele Health（曾用名 Laleme、来了么）整合已授权的 Apple 健康记录，查看睡眠、活动、心率、趋势和健康日记，提供可选周期关怀。",
+    "keywords": "Lele Health, 来了么, Laleme, Lailemma, Apple健康, 睡眠记录, 心率记录, 健康日记, 身体准备度, 周期记录",
+    "kicker": "日常健康 · iPhone、iPad 和 Apple Watch",
+    "heading": "把睡眠、活动、心率和健康日记放在一起",
+    "lead": "Lele Health 是面向日常健康记录的应用，曾用名 Laleme、Lailemma（来了么）。授权连接 Apple 健康后，可以查看可用的睡眠、活动、心率、身体测量数据和变化趋势，记录每日状态。周期关怀为可选功能。",
+    "icon": "lailemma-icon.webp",
+    "screenshots": [
       {
-        kicker: "目前可用",
-        heading: "把周期与日常记录放在一起",
-        intro: "当前商店版本支持经期预测、排卵记录、每日症状、周期异常提醒和可选的 Apple 健康连接。",
-        items: [
-          ["周期与症状", "记录经量、心情、症状和体温，并查看预测日期；预测只用于日常参考。"],
-          ["备孕与怀孕模式", "查看排卵窗口、孕周和预产期等辅助信息，不应把预测结果作为医疗结论。"],
-          ["数据与权限", "商店说明称记录保存在本机；Apple 健康访问可按需授权，也可关闭。"]
+        "file": "lailemma-readiness-home.webp",
+        "width": 520,
+        "height": 1125,
+        "alt": "早期来了么中文首页身体准备度界面",
+        "caption": "开发者提供的较早中文界面示例：身体准备度。当前布局可能变化。"
+      },
+      {
+        "file": "lailemma-readiness-detail.webp",
+        "width": 520,
+        "height": 1125,
+        "alt": "早期身体准备度贡献信号界面",
+        "caption": "较早界面示例：睡眠、HRV 等可用信号。"
+      },
+      {
+        "file": "lailemma-readiness-snapshot.webp",
+        "width": 520,
+        "height": 1125,
+        "alt": "早期日常健康快照与周期信息",
+        "caption": "较早界面示例：健康快照与周期记录。"
+      },
+      {
+        "file": "lailemma-readiness-all-metrics.webp",
+        "width": 520,
+        "height": 1125,
+        "alt": "早期健康指标分类列表",
+        "caption": "较早界面示例：健康指标分类。"
+      }
+    ],
+    "previewLabel": "产品信息",
+    "status": "Lele Health 已采用日常健康优先的产品定位。下方为开发者提供的早期中文截图，当前界面可能变化；中国大陆区商店可用性尚未重新确认，请按账户地区核对。",
+    "visualTitle": "早期中文界面示例",
+    "storeUrl": "https://apps.apple.com/us/app/id6775935474?uo=4",
+    "storeProduct": "lailemma-period-fertility",
+    "storeCountry": "us",
+    "storeLabel": "查看美国区 App Store",
+    "appName": "Lele Health",
+    "entityName": "Lele Health",
+    "identityFile": "lailemma-period-tracker.html",
+    "alternateName": [
+      "Laleme",
+      "Lailemma",
+      "来了么"
+    ],
+    "appCategory": "HealthApplication",
+    "operatingSystem": "iOS, iPadOS, watchOS",
+    "softwareRequirements": "iOS 17.0 或更高版本",
+    "appDescription": "Lele Health（曾用名 Laleme、来了么）整合已授权的 Apple 健康记录，查看睡眠、活动、心率、趋势和健康日记，提供可选周期关怀。",
+    "sections": [
+      {
+        "kicker": "日常健康",
+        "heading": "每天查看自己的健康记录",
+        "intro": "按你主动授权的 Apple 健康数据查看可用指标。显示内容取决于设备、记录和权限。",
+        "items": [
+          [
+            "首页概览",
+            "汇总睡眠、步数、静息心率、HRV、运动时间等可用数据，查看每日状态。"
+          ],
+          [
+            "趋势记录",
+            "查看 7、30 或 90 天的变化，浏览类别和单条记录。"
+          ],
+          [
+            "健康日记",
+            "记录心情、症状及每日笔记，帮助回顾日常状态。"
+          ]
         ]
       },
       {
-        kicker: "2.0.7 已上线",
-        heading: "身体准备度怎样得出估算",
-        intro: "在用户授权且有对应数据时，2.0.7 会参考睡眠、心率变异性、静息心率、手腕温度、血氧、活动和周期阶段，在本机生成身体准备度估算。缺失信号不会被当作已测量数据。",
-        items: [
-          ["分数有依据", "截图展示了睡眠、HRV、周期阶段和手腕温度等因素对当天分数的影响。"],
-          ["不是 Apple 官方分数", "估算在本机利用已授权的健康数据生成，不是 Apple 准备度分数。"],
-          ["不替代医疗判断", "仅供日常状态参考，不能据此诊断疾病，也不能单独决定是否适合运动。"]
+        "kicker": "设备配合",
+        "heading": "Apple Watch 和周期关怀",
+        "intro": "可选功能可以根据个人的设备及记录需求开启。",
+        "items": [
+          [
+            "手表伴侣",
+            "公开商店说明提供手表端可用健康指标和趋势查看。具体数据依赖设备、用户授权和同步。"
+          ],
+          [
+            "周期关怀",
+            "从首页中的独立入口使用经期记录、预测日期、提醒及周期分析。"
+          ],
+          [
+            "本机分析",
+            "商店说明指出记录保存在本机，健康分析在设备上运行。"
+          ]
+        ]
+      },
+      {
+        "kicker": "功能边界",
+        "heading": "身体准备度如何理解？",
+        "intro": "身体准备度是应用基于可用授权数据生成的日常状态估算。",
+        "items": [
+          [
+            "个体数据",
+            "需要足够且可用的健康记录，缺少数据时不应将其当作已测量的信息。"
+          ],
+          [
+            "日常参考",
+            "结果用于日常健康记录和回顾，不能作为医疗诊断或运动安全判断。"
+          ],
+          [
+            "安装前核对",
+            "公开商店记录列出 iOS 17 或以上、简体中文及其他语言支持。当前兼容性和地区可用性以所在地区 App Store 为准。"
+          ]
         ]
       }
     ],
-    faqs: [
-      ["现在下载就能用身体准备度吗？", "美国、日本、德国和土耳其 App Store 当前列出的 2.0.7 版本包含身体准备度。中国大陆商店可用性请先按 Apple 账户地区核对。"],
-      ["身体准备度是 Apple 官方或医疗分数吗？", "不是。它是 Laleme（来了么）在本机依据已授权数据和周期信息计算的日常估算，不提供医疗诊断。"]
+    "faqs": [
+      [
+        "Lele Health 和来了么是同一个应用吗？",
+        "是同一个应用的不同阶段名称。Lele Health 曾用名 Laleme、Lailemma（来了么），目前以日常健康记录为主要定位。"
+      ],
+      [
+        "Lele Health 可以记录哪些健康信息？",
+        "用户授权后可查看可用的睡眠、活动、心率和身体测量记录，以及趋势和日记。实际数据取决于设备及权限。"
+      ],
+      [
+        "周期记录必须开启吗？",
+        "周期关怀为可选功能，可以按自己的需求使用。"
+      ],
+      [
+        "身体准备度是 Apple 官方分数吗？",
+        "身体准备度由 Lele Health 根据可用授权数据估算，仅作日常参考；它不是 Apple 官方评分，也不能替代医疗诊断。"
+      ],
+      [
+        "中国大陆区可以下载吗？",
+        "本次未核实该地区当前可用性，请以 Apple 账户所在地区的商店显示为准。"
+      ]
     ]
   },
   {
@@ -488,6 +570,245 @@ const products = [
       ["Does TwoPic save both camera views together?", "Yes. The chosen layout combines the front and back views in one photo or video and saves the result to the system Photos library."],
       ["Which permissions does TwoPic need?", "Camera access enables capture, microphone access enables recorded audio, and Photos permission enables saving captures. You can manage these permissions in iOS Settings."]
     ]
+  },
+  {
+    "file": "twopic-dual-camera-cn.html",
+    "updatedAt": "2026-12-21",
+    "lang": "zh-CN",
+    "ogLocale": "zh_CN",
+    "title": "TwoPic 双摄同拍｜iPhone 前后摄像头同时拍照录像",
+    "description": "用 TwoPic 同时调用 iPhone 前后摄像头，支持画中画、上下分屏和左右分屏，将所见景象与自己的反应合成照片或视频。",
+    "keywords": "iPhone前后摄像头同时拍摄, 双摄同拍, 前后双摄, 双摄录像, 画中画相机, TwoPic",
+    "kicker": "双摄同拍 · iPhone",
+    "heading": "iPhone 前后摄像头同时拍照和录像",
+    "lead": "TwoPic 让前置和后置摄像头同时取景，把现场景象和拍摄者放进同一张照片或同一段视频。选择画中画、上下分屏或左右分屏，拍摄完成后保存到系统相册。",
+    "icon": "twopic-icon.webp",
+    "screenshots": [
+      {
+        "file": "twopic-pip-screen.webp",
+        "width": 520,
+        "height": 1125,
+        "alt": "TwoPic 双摄同拍画中画实时取景界面",
+        "caption": "真实产品界面：前后摄像头同时取景，画中画布局。"
+      }
+    ],
+    "previewLabel": "产品信息",
+    "status": "中国区 App Store 产品说明列出简体中文界面。双摄取景需要支持多摄像头采集的设备；购买前可在商店核对当前价格和兼容性。",
+    "visualTitle": "应用界面",
+    "storeUrl": "https://apps.apple.com/cn/app/twopic-%E5%8F%8C%E6%91%84%E5%90%8C%E6%8B%8D/id6800405096?uo=4",
+    "storeProduct": "twopic-dual-camera",
+    "storeCountry": "cn",
+    "storeLabel": "在中国区 App Store 查看 TwoPic",
+    "appName": "TwoPic 双摄同拍",
+    "entityName": "TwoPic Dual Camera",
+    "identityFile": "twopic-dual-camera.html",
+    "alternateName": [
+      "TwoPic 双摄同拍",
+      "TwoPic"
+    ],
+    "appCategory": "MultimediaApplication",
+    "operatingSystem": "iOS",
+    "softwareRequirements": "iOS 18.0 或更高版本；双摄取景需要支持的 iPhone XS 或更新机型",
+    "appDescription": "用 TwoPic 同时调用 iPhone 前后摄像头，支持画中画、上下分屏和左右分屏，将所见景象与自己的反应合成照片或视频。",
+    "sections": [
+      {
+        "kicker": "适用场景",
+        "heading": "什么场景适合双摄同拍？",
+        "intro": "旅行、探店、开箱、现场讲解时，可以一边呈现实际景象，一边保留自己的表情或讲解。",
+        "items": [
+          [
+            "画中画",
+            "让景象占据主要画面，人物置于小窗。点击小窗可交换主次画面。"
+          ],
+          [
+            "上下分屏",
+            "两路画面分别占据上、下区域，方便同时呈现现场与人物。"
+          ],
+          [
+            "左右分屏",
+            "两路画面并排，适合需要均衡展示两个视角的场景。"
+          ]
+        ]
+      },
+      {
+        "kicker": "拍摄流程",
+        "heading": "如何在 iPhone 上同时使用前后摄像头？",
+        "intro": "先确认设备兼容性，再授权相机，选择布局并检查两路实时画面。",
+        "items": [
+          [
+            "选择布局",
+            "在取景时切换画中画、上下分屏或左右分屏。"
+          ],
+          [
+            "拍照或录像",
+            "选择支持的摄像头组合，可按设备调整画质和录音麦克风方位。"
+          ],
+          [
+            "检查成片",
+            "拍摄结果直接进入系统相册，保存后可以按需要继续编辑或分享。"
+          ]
+        ]
+      },
+      {
+        "kicker": "下载前确认",
+        "heading": "设备、权限与隐私",
+        "intro": "双摄同时采集依赖硬件能力。",
+        "items": [
+          [
+            "设备要求",
+            "中国区商店说明要求 iPhone XS 或更新机型及 iOS 18.0 或以上。具体组合由机型决定，不支持的设备会收到提示。"
+          ],
+          [
+            "相机与相册权限",
+            "相机用于取景，麦克风用于录音，相册权限用于保存拍摄内容。可在系统设置中管理。"
+          ],
+          [
+            "本机处理",
+            "开发者在 App Store 说明 TwoPic 无需网络、无数据收集，照片和视频保存在系统相册。"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "iPhone 可以同时调用前置和后置摄像头吗？",
+        "支持同时采集的机型可以。TwoPic 要求 iPhone XS 或更新机型及 iOS 18.0 或以上，具体摄像头组合请以设备检测结果为准。"
+      ],
+      [
+        "TwoPic 支持同时拍视频吗？",
+        "支持照片和录像，按所选画中画或分屏布局同时记录两个视角并将成片保存至相册。"
+      ],
+      [
+        "TwoPic 支持中文吗？",
+        "中国区 App Store 说明其当前界面为简体中文。"
+      ],
+      [
+        "拍摄的照片和视频会上传吗？",
+        "开发者在 App Store 标注应用无需网络且不收集数据，拍摄结果保存在系统相册。"
+      ]
+    ]
+  },
+  {
+    "file": "inkstone-markdown-notes-cn.html",
+    "updatedAt": "2026-12-21",
+    "lang": "zh-CN",
+    "ogLocale": "zh_CN",
+    "title": "Inkstone Notes｜iPhone Markdown 笔记、iCloud 同步与 PDF 导出",
+    "description": "Inkstone 将笔记保存为普通 .md 文件，支持 iCloud Drive、双向链接、离线 Mermaid 和 KaTeX、全文搜索及 PDF/HTML 导出。",
+    "keywords": "iPhone Markdown笔记, Markdown编辑器, iCloud笔记, 双向链接笔记, Mermaid, Markdown导出PDF, Inkstone",
+    "kicker": "轻量写作 · iPhone",
+    "heading": "iPhone Markdown 笔记，直接保存为 .md 文件",
+    "lead": "Inkstone 将每篇笔记保存为普通 Markdown 文件，支持在 iPhone 端写作、链接和检索。当笔记保存在已启用且可用的 iCloud Drive 文件夹时，可以在 Mac 上用其他 Markdown 编辑器继续查看或编辑。",
+    "icon": "inkstone-icon.webp",
+    "socialImage": "og-inkstone-notes.jpg",
+    "socialImageAlt": "Inkstone Markdown 笔记与真实 iPhone 编辑器",
+    "screenshots": [
+      {
+        "file": "inkstone-editor-screen.webp",
+        "width": 520,
+        "height": 1130,
+        "alt": "Inkstone Markdown 编辑器的链接、任务清单与富文本复制界面",
+        "caption": "真实产品界面：在 iPhone 上编辑 Markdown 文件。"
+      }
+    ],
+    "previewLabel": "产品信息",
+    "status": "中国区 App Store 产品说明列出 iOS 18.0 或以上及简体中文、英语界面。当前价格与兼容性请以商店页面为准。",
+    "visualTitle": "应用界面",
+    "storeUrl": "https://apps.apple.com/cn/app/inkstone-notes-markdown/id6810287923?uo=4",
+    "storeProduct": "inkstone-markdown-notes",
+    "storeCountry": "cn",
+    "storeLabel": "在中国区 App Store 查看 Inkstone",
+    "appName": "Inkstone Notes Markdown",
+    "entityName": "Inkstone Notes Markdown",
+    "identityFile": "inkstone-markdown-notes.html",
+    "alternateName": [
+      "Inkstone"
+    ],
+    "appCategory": "ProductivityApplication",
+    "operatingSystem": "iOS",
+    "softwareRequirements": "iOS 18.0 或更高版本",
+    "appDescription": "Inkstone 将笔记保存为普通 .md 文件，支持 iCloud Drive、双向链接、离线 Mermaid 和 KaTeX、全文搜索及 PDF/HTML 导出。",
+    "sections": [
+      {
+        "kicker": "文件和同步",
+        "heading": "Markdown 笔记如何在 iPhone 和 Mac 之间使用？",
+        "intro": "把需要同步的笔记放在 iCloud Drive 文件夹中，启用同步后可以在 iPhone 的「文件」和 Mac 的 Finder 中打开。",
+        "items": [
+          [
+            "普通文件",
+            "每篇笔记使用 .md 格式，可用其他编辑器打开；保存或迁移附图时需要保留相关附件。"
+          ],
+          [
+            "跨设备访问",
+            "iCloud Drive 开启并完成同步后，可访问同一文件夹。仅保存在本机的笔记不会自动出现在其他设备。"
+          ],
+          [
+            "双向链接",
+            "输入 [[笔记标题]] 建立链接，通过反向链接找到引用当前笔记的文档，也可以创建尚不存在的笔记。"
+          ]
+        ]
+      },
+      {
+        "kicker": "写作场景",
+        "heading": "用 Markdown 管理工作笔记",
+        "intro": "将项目索引、会议记录、每日进度和待办事项写成独立文件，通过链接串联。",
+        "items": [
+          [
+            "写作与检索",
+            "支持语法高亮、实时预览、大纲、标签、每日笔记和全文搜索。"
+          ],
+          [
+            "公式和图表",
+            "内置 KaTeX 和 Mermaid，公式与图表可在设备上渲染。"
+          ],
+          [
+            "任务清单",
+            "在预览中勾选任务，利用文件夹和链接管理多个项目。"
+          ]
+        ]
+      },
+      {
+        "kicker": "分享与交付",
+        "heading": "Markdown 笔记如何导出 PDF 与 HTML？",
+        "intro": "打开笔记，选择对应导出或排版复制功能，导出后检查图片和阅读效果。",
+        "items": [
+          [
+            "PDF、HTML",
+            "导出阅读用的排版文档，支持把可用图片附件带入导出的文件。"
+          ],
+          [
+            "富文本",
+            "适合将排版后的内容粘贴至支持富文本的编辑器，粘贴后应检查格式。"
+          ],
+          [
+            "源文件",
+            "如需继续编辑或迁移链接关系，可通过系统「文件」复制原始 .md 文件和其相关附件。渲染后的 PDF、HTML 不等同于完整的双向链接笔记库。"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "Inkstone 的笔记是什么文件格式？",
+        "每篇笔记是普通 Markdown（.md）文件，可用其他兼容编辑器打开。"
+      ],
+      [
+        "是否可以在 Mac 上打开 iPhone 的笔记？",
+        "当文件夹保存在 iCloud Drive 且同步已启用、可用时，可从 Mac 的 Finder 访问文件并用其他编辑器编辑。"
+      ],
+      [
+        "Mermaid 图表和数学公式可以离线预览吗？",
+        "内置 Mermaid 和 KaTeX，可在设备上渲染。文件同步仍依赖 iCloud Drive 的可用性和连接。"
+      ],
+      [
+        "如何将 Markdown 笔记发给别人？",
+        "可以导出 PDF 或 HTML，复制排版后的富文本，或从系统「文件」分享原始 .md 和相关附件。"
+      ],
+      [
+        "Inkstone 支持哪些语言？",
+        "中国区 App Store 记录显示界面支持简体中文和英语，要求 iOS 18.0 或以上。"
+      ]
+    ]
   }
 ];
 
@@ -504,29 +825,31 @@ function itemList(items) {
 function schemaFor(page) {
   const canonical = `${origin}/${page.file}`;
   const primaryScreenshot = page.screenshots[0];
+  const appEntityId = `${origin}/${page.identityFile ?? page.file}#app`;
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "WebPage", "@id": `${canonical}#page`, url: canonical, name: page.title,
         description: page.description, inLanguage: page.lang,
+        ...(page.updatedAt ? { dateModified: page.updatedAt } : {}),
         ...(primaryScreenshot ? { primaryImageOfPage: {
           "@type": "ImageObject", url: `${origin}/assets/${primaryScreenshot.file}`,
           width: primaryScreenshot.width ?? 520, height: primaryScreenshot.height ?? 1125,
           caption: primaryScreenshot.alt
         } } : {}),
         isPartOf: { "@id": `${origin}/#website` }, publisher: { "@id": `${origin}/#publisher` },
-        mainEntity: { "@id": `${canonical}#app` }
+        mainEntity: { "@id": appEntityId }
       },
       {
-        "@type": "SoftwareApplication", "@id": `${canonical}#app`, name: page.appName,
-        ...(page.file.startsWith("lailemma") ? { alternateName: ["Lailemma", "Lailemma - Period & Fertility", "Laleme", "Laleme - Health Tracker", "来了么"] } : {}),
+        "@type": "SoftwareApplication", "@id": appEntityId, name: page.entityName ?? page.appName,
+        ...(page.file.startsWith("lailemma") ? { alternateName: ["Lailemma", "Lailemma - Period & Fertility", "Laleme", "Laleme - Health Tracker", "来了么"] } : page.alternateName ? { alternateName: page.alternateName } : {}),
         applicationCategory: page.appCategory, operatingSystem: page.operatingSystem,
         softwareRequirements: page.softwareRequirements, softwareVersion: page.softwareVersion,
         url: page.storeUrl, downloadUrl: page.storeUrl, description: page.appDescription,
         image: `${origin}/assets/${page.icon}`,
         ...(page.screenshots.length ? { screenshot: page.screenshots.map((shot) => `${origin}/assets/${shot.file}`) } : {}),
-        offers: { "@type": "Offer", price: page.price, priceCurrency: page.currency, availability: "https://schema.org/InStock" }
+        ...(page.price !== undefined ? { offers: { "@type": "Offer", price: page.price, priceCurrency: page.currency, availability: "https://schema.org/InStock" } } : {})
       },
       {
         "@type": "BreadcrumbList", "@id": `${canonical}#breadcrumb`, name: page.appName, numberOfItems: 3,
@@ -555,17 +878,23 @@ function render(page) {
   if (!appId) throw new Error(`${page.file}: App Store ID missing`);
   const schema = JSON.stringify(schemaFor(page)).replace(/</g, "\\u003c");
   const isLailemma = page.file.startsWith("lailemma");
-  const isInkstone = page.file === "inkstone-markdown-notes.html";
-  const alternates = isLailemma ? `\n${lailemmaLanguages.map(([lang, file]) => `<link rel="alternate" hreflang="${lang}" href="${origin}/${file}">`).join("\n")}
-<link rel="alternate" hreflang="x-default" href="${origin}/lailemma-period-tracker.html">` : "";
+  const isInkstone = page.file.startsWith("inkstone-markdown-notes");
+  const productLanguages = isLailemma
+    ? lailemmaLanguages
+    : page.file.startsWith("twopic-dual-camera")
+      ? [["en", "twopic-dual-camera.html", "English"], ["zh-CN", "twopic-dual-camera-cn.html", "简体中文"]]
+      : [["en", "inkstone-markdown-notes.html", "English"], ["zh-CN", "inkstone-markdown-notes-cn.html", "简体中文"]];
+  const defaultLanguagePage = productLanguages[0][1];
+  const alternates = `\n${productLanguages.map(([lang, file]) => `<link rel="alternate" hreflang="${lang}" href="${origin}/${file}">`).join("\n")}
+<link rel="alternate" hreflang="x-default" href="${origin}/${defaultLanguagePage}">`;
   const screenshotMarkup = page.screenshots.map((shot) => `<figure><img src="assets/${shot.file}" width="${shot.width ?? 520}" height="${shot.height ?? 1125}" loading="${isInkstone ? "eager" : "lazy"}" ${isInkstone ? 'fetchpriority="high"' : ""} decoding="async" alt="${escapeHtml(shot.alt)}"><figcaption>${escapeHtml(shot.caption)}</figcaption></figure>`).join("\n");
   const heroScreensMarkup = isInkstone ? `<div class="notes-app-hero-visual" aria-labelledby="new-app-screen-title"><p class="section-kicker">${ui.screen}</p><h2 id="new-app-screen-title">${ui.inside}</h2><div class="new-app-screens">${screenshotMarkup}</div></div>` : "";
-  const visualSectionMarkup = isInkstone ? "" : `<section class="section new-app-visual" aria-labelledby="new-app-screen-title"><div class="section-inner"><p class="section-kicker">${ui.screen}</p><h2 id="new-app-screen-title">${page.status ? ui.preview : ui.inside}</h2><div class="new-app-screens">${screenshotMarkup}</div></div></section>`;
+  const visualSectionMarkup = isInkstone ? "" : `<section class="section new-app-visual" aria-labelledby="new-app-screen-title"><div class="section-inner"><p class="section-kicker">${ui.screen}</p><h2 id="new-app-screen-title">${page.visualTitle ?? (page.status ? ui.preview : ui.inside)}</h2><div class="new-app-screens">${screenshotMarkup}</div></div></section>`;
   const sectionMarkup = page.sections.map((section, index) => `<section class="section content-section${index % 2 ? " alt-section" : ""}"${section.id ? ` id="${escapeHtml(section.id)}"` : ""}><div class="section-inner content-grid"><div><p class="section-kicker">${escapeHtml(section.kicker)}</p><h2>${escapeHtml(section.heading)}</h2><p>${escapeHtml(section.intro)}</p></div><div class="content-list">${itemList(section.items)}</div></div></section>`).join("\n");
   const faqMarkup = page.faqs.map(([question, answer]) => `<details><summary>${escapeHtml(question)}</summary><p>${escapeHtml(answer)}</p></details>`).join("\n");
-  const languageLinks = isLailemma ? lailemmaLanguages.filter(([, file]) => file !== page.file).map(([lang, file, name]) => `<a href="${file}" lang="${lang}">${escapeHtml(name)}</a>`).join("") : "";
+  const languageLinks = productLanguages.filter(([, file]) => file !== page.file).map(([lang, file, name]) => `<a href="${file}" lang="${lang}" hreflang="${lang}">${escapeHtml(name)}</a>`).join("");
   const statusMarkup = page.status ? `<p class="new-app-status"><strong>${escapeHtml(page.previewLabel)}</strong> ${page.historicalNote ? `${escapeHtml(page.historicalNote)} ` : ""}${escapeHtml(page.status)}</p>` : "";
-  const productMeta = page.checkedAt ? `<p class="article-meta"><a href="about.html">CrazyAIAgent</a> · <span>Version ${escapeHtml(page.softwareVersion)}</span> · ${ui.checked ?? ({"zh-CN":"产品信息核对日期","ja-JP":"製品情報確認日","de-DE":"Produktdaten geprüft","tr-TR":"Ürün bilgileri kontrol edildi"}[page.lang] ?? "Product details checked")} <time datetime="${page.checkedAt}">${new Date(`${page.checkedAt}T00:00:00Z`).toLocaleDateString(page.lang, { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</time></p>` : "";
+  const productMeta = page.checkedAt ? `<p class="article-meta"><a href="about.html">CrazyAIAgent</a> · <span>Version ${escapeHtml(page.softwareVersion)}</span> · ${ui.checked ?? ({"zh-CN":"产品信息核对日期","ja-JP":"製品情報確認日","de-DE":"Produktdaten geprüft","tr-TR":"Ürün bilgileri kontrol edildi"}[page.lang] ?? "Product details checked")} <time datetime="${page.checkedAt}">${new Date(`${page.checkedAt}T00:00:00Z`).toLocaleDateString(page.lang, { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</time></p>` : page.updatedAt ? `<p class="article-meta"><a href="about.html">CrazyAIAgent</a> · 页面更新于 <time datetime="${page.updatedAt}">${new Date(`${page.updatedAt}T00:00:00Z`).toLocaleDateString(page.lang, { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</time></p>` : "";
   return `<!doctype html>
 <html lang="${page.lang}">
 <head>

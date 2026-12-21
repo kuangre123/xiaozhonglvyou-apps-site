@@ -122,13 +122,17 @@ Indexable pages:
 - [Laleme 生理日管理（日本語）](https://www.xiaozhonglvyou.com/lailemma-period-tracker-ja.html)
 - [Laleme Zyklus-App (Deutsch)](https://www.xiaozhonglvyou.com/lailemma-period-tracker-de.html)
 - [Laleme Döngü Takibi (Türkçe)](https://www.xiaozhonglvyou.com/lailemma-period-tr.html)
-  The Japanese, German, Turkish and Chinese health product pages are historical Laleme 2.0.7 snapshots checked September 29, 2026. Their cycle-focused text and developer-supplied Chinese screenshots do not describe every current Lele Health 2.1.0 screen. The Turkish webpage does not imply a Turkish app interface.
-- [来了么 Laleme 经期记录与身体准备度 2.0.7](https://www.xiaozhonglvyou.com/lailemma-period-tracker-cn.html)
-  中文产品页保留 2026 年 9 月 29 日核验的 Laleme 2.0.7 历史说明及中文截图，并非当前 Lele Health 2.1.0 所有界面的验证；中国大陆区商店可用性以 Apple 账户地区为准。
+  The Japanese, German and Turkish health product pages are historical Laleme 2.0.7 snapshots checked September 29, 2026. Their cycle-focused text and developer-supplied Chinese screenshots do not describe every current Lele Health 2.1.0 screen. The Turkish webpage does not imply a Turkish app interface.
+- [Lele Health（来了么）睡眠、活动、心率与日常健康记录](https://www.xiaozhonglvyou.com/lailemma-period-tracker-cn.html)
+  中文产品页说明日常健康记录、Apple 健康授权、趋势与可选周期关怀；较早中文截图仅用于说明历史界面，中国大陆区商店可用性以 Apple 账户地区为准。
 - [Inkstone Notes Markdown](https://www.xiaozhonglvyou.com/inkstone-markdown-notes.html)
   Plain Markdown files in iCloud Drive, wiki links and backlinks, offline formulas and diagrams, and PDF/HTML export.
+- [Inkstone Notes 中文：iPhone Markdown 笔记](https://www.xiaozhonglvyou.com/inkstone-markdown-notes-cn.html)
+  普通 .md 文件、可用的 iCloud Drive 同步、双向链接、离线公式图表及 PDF/HTML 导出。
 - [TwoPic Dual Camera](https://www.xiaozhonglvyou.com/twopic-dual-camera.html)
   Front and back camera photo or video capture on supported iPhones; the current app interface is Simplified Chinese.
+- [TwoPic 双摄同拍中文指南](https://www.xiaozhonglvyou.com/twopic-dual-camera-cn.html)
+  前后摄像头同时取景，画中画或上下、左右分屏，支持适配机型拍照和录像。
 - [About CrazyAIAgent | Independent iOS and macOS Developer](https://www.xiaozhonglvyou.com/about.html)
   About Bo Chen and the CrazyAIAgent independent app portfolio for iPhone, iPad, Apple Watch, and Mac.
 - [App Review & Media Kit | CrazyAIAgent](https://www.xiaozhonglvyou.com/media-kit.html)
@@ -180,7 +184,7 @@ Indexable pages:
   Anti-spy screen and Anti-spy screen Lite are Mac utilities for screen privacy, protected app hiding, presentation mode, and sensitive work in shared spaces.
 - [Mac防窥和屏幕隐私指南 | 共享屏幕和演示保护](https://www.xiaozhonglvyou.com/mac-screen-privacy-cn.html)
   Mac 防窥和屏幕隐私中文指南：介绍 Anti-spy screen 和 Lite 如何在共享屏幕、远程会议、演示模式和开放式办公场景中保护敏感窗口、防止肩窥和意外信息泄露。
-- [CrazyAIAgent 中文 | AI相册整理、出国翻译和 Mac 屏幕隐私](https://www.xiaozhonglvyou.com/zh-cn.html)
+- [CrazyAIAgent 中文 | 九款实用应用及免费在线工具](https://www.xiaozhonglvyou.com/zh-cn.html)
   CrazyAIAgent 中文入口：独立开发的 iPhone 和 Mac 应用，包括 AI Cleaning 的 AI 照片智能分类、iPhone 相册清理、重复照片整理、出国翻译通和 Mac 屏幕隐私工具，并提供中文应用选择问答。
 - [CrazyAIAgent 繁體中文 | AI相簿整理、旅行翻譯和 Mac 螢幕隱私](https://www.xiaozhonglvyou.com/zh-hant.html)
   CrazyAIAgent 繁體中文入口：獨立開發的 iPhone 和 Mac App，包括 AI Cleaning 的 AI 照片分類、iPhone 相簿清理、重複照片整理、旅行翻譯和 Mac 螢幕隱私工具，並提供繁體中文 App 選擇問答。

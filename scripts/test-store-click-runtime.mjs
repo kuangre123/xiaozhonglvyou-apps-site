@@ -46,6 +46,8 @@ function storeLink(product, appId, country = "us", explicitCountry = true) {
 const products = [
   ["/inkstone-markdown-notes.html", "inkstone-notes-markdown", "6810287923", "us"],
   ["/twopic-dual-camera.html", "twopic-dual-camera", "6800405096", "us"],
+  ["/twopic-dual-camera-cn.html", "twopic-dual-camera", "6800405096", "cn"],
+  ["/inkstone-markdown-notes-cn.html", "inkstone-markdown-notes", "6810287923", "cn"],
   ["/lailemma-period-tracker.html", "lailemma-period-fertility", "6775935474", "us"],
   ["/lailemma-period-tracker-cn.html", "lailemma-period-fertility", "6775935474", "us"],
   ["/lailemma-period-tracker-ja.html", "lailemma-period-fertility", "6775935474", "jp"],
