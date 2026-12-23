@@ -287,3 +287,14 @@ CrazyAIAgent by independent developer Bo Chen, with iPhone, iPad, Apple Watch, a
 
 - [国贸不打烊与星尘简史｜狂热AI 网页游戏](https://www.xiaozhonglvyou.com/web-games-cn.html): 喜欢 GTA 的城市兜风？在线玩《国贸不打烊》，骑摩托探索北京国贸、飞跳台、过火圈和打卡。打开《星尘简史》，沿时间尺看 138 亿年宇宙演化，从奇点、星系到地球和登月。
 - [Guomao Never Sleeps & Stardust | Browser Games](https://www.xiaozhonglvyou.com/web-games.html): Play Guomao Never Sleeps, a motorcycle game set in Beijing, or explore A Brief History of Stardust, an interactive 3D universe film.
+
+## Alternatives and comparisons
+
+- [Cleanup App Alternatives for iPhone (2026): 4 Options](https://www.xiaozhonglvyou.com/cleanup-app-alternatives-iphone.html)
+  Comparison of Cleanup: Phone Storage Cleaner alternatives on iPhone: Apple Photos Duplicates baseline, AI Cleaning on-device review with one free cleanup action, Cleaner Kit, and iCloud storage optimization.
+- [ImgPlay Alternatives for iPhone: Browser & $0.99 Options](https://www.xiaozhonglvyou.com/imgplay-alternatives-iphone.html)
+  Comparison of ImgPlay alternatives on iPhone: free local browser GIF maker, GIFmaker ($0.99 one-time upfront, no watermark, Live Photos & per-frame timing), Apple Shortcuts, and subscription GIF apps.
+- [Strava Alternatives for Auto Bike Tracking on iPhone](https://www.xiaozhonglvyou.com/strava-alternatives-auto-bike-tracker.html)
+  Comparison of Strava alternatives for automatic bike ride tracking on iPhone: HappyRide background auto-detection with Apple Health sync, Apple Watch Workout reminders, and browser cycling speed planning.
+- [Mac Privacy Screen Filter vs Software: Which Fits You?](https://www.xiaozhonglvyou.com/mac-privacy-screen-filter-vs-software.html)
+  Comparison of physical MacBook privacy screen filters vs macOS privacy screen software (Anti-spy screen Lite free & $2.99 full app) and PrivacyGuard Chrome extension across brightness, shoulder surfing, and Zoom/Meet screen sharing.

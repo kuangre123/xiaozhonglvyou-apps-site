@@ -21,7 +21,7 @@
   };
   function find(name) { return widget.querySelector("[data-image-" + name + "]"); }
   var form = find("form"), fileInput = find("file"), controls = find("controls"), widthInput = find("width"), heightInput = find("height");
-  var formatInput = find("format"), qualityInput = find("quality"), qualityValue = find("quality-value"), run = find("run"), clear = find("clear");
+  var formatInput = find("format"), qualityInput = find("quality"), qualityValue = find("quality-value"), run = find("run"), sampleBtn = find("sample"), clear = find("clear");
   var status = find("status"), error = find("error"), sourceContainer = find("source"), resultContainer = find("result"), sourcePanel = find("source-panel"), resultPanel = find("result-panel"), download = find("download");
   var sourceImage = document.createElement("img"), resultImage = document.createElement("img");
   [[sourceImage, sourceContainer], [resultImage, resultContainer]].forEach(function (pair) {
@@ -192,10 +192,9 @@
     }
   } catch (_) { /* Actual encoder type is checked again before offering a download. */ }
 
-  fileInput.addEventListener("change", async function () {
-    var file = fileInput.files && fileInput.files[0];
+  async function loadSelectedFile(file) {
     reset(true);
-    if (!file) return;
+    if (!file) return false;
     var token = revision;
     clear.disabled = false;
     setStatus(words.loading);
@@ -203,13 +202,13 @@
     try {
       if (file.size > MAX_BYTES) throw new Error(words.tooLarge);
       var header = inspectHeader(await file.arrayBuffer());
-      if (token !== revision) return;
+      if (token !== revision) return false;
       if (!header.type) throw new Error(words.unsupported);
       if (header.width && header.height && tooManyPixels(header.width, header.height)) throw new Error(words.tooManyPixels);
       var url = URL.createObjectURL(file);
       sourceUrl = url;
       var decoded = await loadImage(file, url);
-      if (token !== revision) { if (typeof decoded.close === "function") decoded.close(); return; }
+      if (token !== revision) { if (typeof decoded.close === "function") decoded.close(); return false; }
       var width = decoded.naturalWidth || decoded.width, height = decoded.naturalHeight || decoded.height;
       if (tooManyPixels(width, height)) {
         if (typeof decoded.close === "function") decoded.close();
@@ -228,29 +227,47 @@
       run.disabled = false;
       updateQuality();
       setStatus(words.ready);
+      return true;
     } catch (failure) {
-      if (token !== revision) return;
+      if (token !== revision) return false;
       if (sourceUrl) URL.revokeObjectURL(sourceUrl);
       sourceUrl = null;
       setStatus(words.empty);
       setError(Object.keys(words).some(function (key) { return words[key] === failure.message; }) ? failure.message : words.unreadable);
+      return false;
     } finally {
       if (token === revision) widget.removeAttribute("aria-busy");
     }
-  });
-  [widthInput, heightInput].forEach(function (input) {
-    input.addEventListener("input", function () {
-      invalidate(source ? words.changed : words.empty);
-      adjustDimensions(input === widthInput ? "width" : "height");
-    });
-  });
-  [formatInput, qualityInput].forEach(function (input) {
-    input.addEventListener("input", function () { invalidate(source ? words.changed : words.empty); updateQuality(); });
-    input.addEventListener("change", function () { invalidate(source ? words.changed : words.empty); updateQuality(); });
-  });
-  clear.addEventListener("click", function () { reset(); fileInput.focus(); });
-  form.addEventListener("submit", async function (event) {
-    event.preventDefault();
+  }
+  async function createSampleFile() {
+    var c = document.createElement("canvas");
+    c.width = 1200; c.height = 800;
+    var ctx = c.getContext("2d");
+    if (!ctx) throw new Error(words.capability);
+    if (typeof ctx.createLinearGradient === "function") {
+      var sky = ctx.createLinearGradient(0, 0, 0, 800);
+      sky.addColorStop(0, "#0f4d46"); sky.addColorStop(0.55, "#1f7a6d"); sky.addColorStop(1, "#e8f5f1");
+      ctx.fillStyle = sky;
+    } else {
+      ctx.fillStyle = "#0f4d46";
+    }
+    ctx.fillRect(0, 0, 1200, 800);
+    ctx.fillStyle = "#fbbf24"; ctx.fillRect(880, 110, 140, 140);
+    ctx.fillStyle = "#134e4a"; ctx.fillRect(0, 500, 1200, 300);
+    ctx.fillStyle = "#ffffff"; ctx.fillRect(96, 130, 580, 290);
+    ctx.fillStyle = "#111827"; ctx.fillRect(136, 180, 340, 36);
+    ctx.fillStyle = "#047857"; ctx.fillRect(136, 240, 480, 24);
+    ctx.fillStyle = "#6b7280"; ctx.fillRect(136, 286, 420, 20);
+    ctx.fillStyle = "#34d399"; ctx.fillRect(136, 336, 180, 44);
+    for (var i = 0; i < 6; i += 1) {
+      ctx.fillStyle = ["#047857", "#0ea5e9", "#f59e0b", "#ef4444", "#8b5cf6", "#111827"][i];
+      ctx.fillRect(96 + i * 170, 560, 140, 140);
+    }
+    var blob = await encode(c, "image/png", 1);
+    c.width = 1; c.height = 1;
+    return new File([blob], "sample-photo.png", { type: "image/png" });
+  }
+  async function runExport() {
     if (!source) return;
     invalidate();
     var width = Number(widthInput.value), height = Number(heightInput.value), type = formatInput.value, quality = Number(qualityInput.value) / 100;
@@ -294,6 +311,42 @@
       canvas.width = 1; canvas.height = 1;
       if (token === revision) { widget.removeAttribute("aria-busy"); run.disabled = false; }
     }
+  }
+
+  fileInput.addEventListener("change", async function () {
+    var file = fileInput.files && fileInput.files[0];
+    await loadSelectedFile(file);
+  });
+  if (sampleBtn) {
+    sampleBtn.addEventListener("click", async function () {
+      try {
+        fileInput.value = "";
+        var sample = await createSampleFile();
+        if (await loadSelectedFile(sample)) {
+          formatInput.value = "image/jpeg";
+          qualityInput.value = "80";
+          updateQuality();
+          await runExport();
+        }
+      } catch (failure) {
+        setError(failure.message || words.encode);
+      }
+    });
+  }
+  [widthInput, heightInput].forEach(function (input) {
+    input.addEventListener("input", function () {
+      invalidate(source ? words.changed : words.empty);
+      adjustDimensions(input === widthInput ? "width" : "height");
+    });
+  });
+  [formatInput, qualityInput].forEach(function (input) {
+    input.addEventListener("input", function () { invalidate(source ? words.changed : words.empty); updateQuality(); });
+    input.addEventListener("change", function () { invalidate(source ? words.changed : words.empty); updateQuality(); });
+  });
+  clear.addEventListener("click", function () { reset(); fileInput.focus(); });
+  form.addEventListener("submit", async function (event) {
+    event.preventDefault();
+    await runExport();
   });
   download.addEventListener("click", function () {
     if (result) telemetry("tool_download", { output_format: mimeNames[result.type], output_width: result.width, output_height: result.height });

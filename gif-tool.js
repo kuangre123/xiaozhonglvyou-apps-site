@@ -159,8 +159,29 @@
   $('cancel').addEventListener('click', () => { invalidate(text.cancelled); });
   $('clear').addEventListener('click', () => { invalidate(text.ready); files = []; $('input').value = ''; showFiles(); });
   $('download').addEventListener('click', () => { if (resultUrl) analytics('tool_download'); });
-  $('form').addEventListener('submit', async (event) => {
-    event.preventDefault(); if (running) return;
+  async function createSampleFrames() {
+    const palettes = [
+      ['#0f4d46', '#34d399', '#ffffff'],
+      ['#1e3a8a', '#38bdf8', '#ffffff'],
+      ['#7c2d12', '#fbbf24', '#ffffff'],
+      ['#4c1d95', '#a78bfa', '#ffffff']
+    ];
+    const generated = [];
+    for (let i = 0; i < palettes.length; i += 1) {
+      const { el, ctx } = canvas(480, 320);
+      const [bg, accent, fg] = palettes[i];
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, 480, 320);
+      ctx.fillStyle = accent; ctx.fillRect(48 + i * 84, 72, 128, 128);
+      ctx.fillStyle = fg; ctx.fillRect(48, 240, 96 * (i + 1), 24);
+      const blob = await new Promise((resolve, reject) => {
+        el.toBlob((out) => (out ? resolve(out) : reject(new Error('failed'))), 'image/png');
+      });
+      generated.push(new File([blob], `sample-frame-${i + 1}.png`, { type: 'image/png' }));
+    }
+    return generated;
+  }
+  async function runCreate() {
+    if (running) return;
     invalidate(); const ticket = revision; operation = new AbortController();
     try {
       if (!codec) throw new Error('unavailable'); checkFiles(files); const max = Number($('size').value); if (![240, 320, 480, 640].includes(max)) throw new Error('output-limit');
@@ -174,6 +195,24 @@
       status(text.done); analytics('tool_success', { frames: result.frames, output_bytes: blob.size, width: result.width, height: result.height });
     } catch (error) { if (error === stop || ticket !== revision) status(text.cancelled); else status(errorMessage(error), true); }
     finally { operation = null; setBusy(false); }
+  }
+  if ($('sample')) {
+    $('sample').addEventListener('click', async () => {
+      if (running) return;
+      if (mode() !== 'photos') { $('mode').value = 'photos'; setMode(); }
+      invalidate();
+      try {
+        if (!codec) throw new Error('unavailable');
+        files = await createSampleFrames();
+        $('delay').value = '350';
+        showFiles();
+        await runCreate();
+      } catch (error) { status(errorMessage(error), true); }
+    });
+  }
+  $('form').addEventListener('submit', async (event) => {
+    event.preventDefault();
+    await runCreate();
   });
   window.addEventListener('pagehide', () => { revision++; operation?.abort(); releaseThumbnails(); revokeResult(); });
   setMode();
