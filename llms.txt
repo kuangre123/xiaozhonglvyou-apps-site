@@ -298,3 +298,13 @@ CrazyAIAgent by independent developer Bo Chen, with iPhone, iPad, Apple Watch, a
   Comparison of Strava alternatives for automatic bike ride tracking on iPhone: HappyRide background auto-detection with Apple Health sync, Apple Watch Workout reminders, and browser cycling speed planning.
 - [Mac Privacy Screen Filter vs Software: Which Fits You?](https://www.xiaozhonglvyou.com/mac-privacy-screen-filter-vs-software.html)
   Comparison of physical MacBook privacy screen filters vs macOS privacy screen software (Anti-spy screen Lite free & $2.99 full app) and PrivacyGuard Chrome extension across brightness, shoulder surfing, and Zoom/Meet screen sharing.
+## Travel translation cluster (EN & ZH)
+
+- [Google Translate Alternatives for iPhone Travel (2026)](https://www.xiaozhonglvyou.com/google-translate-alternatives-iphone.html)
+  Comparison of Google Translate alternatives for iPhone travel: built-in Apple Translate with On-Device Mode, Translation Specialist for voice/camera/phrase flashcards, DeepL, and Papago.
+- [Best Translator App for Japan on iPhone: Menus & Trains](https://www.xiaozhonglvyou.com/japan-travel-translator-app-iphone.html)
+  Practical guide to choosing and preparing iPhone translator apps for Japan travel: vertical Japanese menus, izakaya boards, train ticket machines, convenience-store labels, and offline Airport Mode checks.
+- [出国旅游翻译 App 推荐（2026）：iPhone 离线、语音与菜单对比](https://www.xiaozhonglvyou.com/travel-translator-comparison-cn.html)
+  2026 年 iPhone 出国旅游翻译 App 中文对比指南：横向比较 Apple 翻译、出国翻译通、Google 翻译与 Papago 的语音对话、菜单拍照 OCR、离线支持与行前测试步骤。
+- [iPhone 拍照翻译菜单怎么用？出国点餐、路牌与离线排查指南](https://www.xiaozhonglvyou.com/menu-camera-translator-guide-cn.html)
+  iPhone 拍照翻译国外菜单、日文竖排、超市配料表与车站指示牌 5 步教程：对比 Apple 系统实况文本与出国翻译通拍照 OCR 流程，并附弱网/离线排查方法。

@@ -39,6 +39,10 @@ export const articleKeywordsByFile = new Map([
   ["cleanup-app-alternatives-iphone.html", ["Cleanup app alternatives", "Cleanup Phone Storage Cleaner alternative", "iPhone photo cleaner without weekly subscription", "free iPhone duplicate photo cleaner", "AI Cleaning vs Cleanup"]],
   ["imgplay-alternatives-iphone.html", ["ImgPlay alternatives", "ImgPlay alternative iPhone", "GIF maker app without subscription", "no watermark GIF maker iPhone", "GIFmaker vs ImgPlay"]],
   ["strava-alternatives-auto-bike-tracker.html", ["Strava alternatives", "Strava alternative automatic bike tracking", "bike ride tracker without pressing start", "free iPhone cycling tracker Apple Health", "HappyRide vs Strava"]],
-  ["mac-privacy-screen-filter-vs-software.html", ["Mac privacy screen filter vs software", "physical privacy screen alternative MacBook", "Mac privacy filter screen sharing", "software privacy screen Mac", "Anti-spy screen vs privacy filter"]]
+  ["mac-privacy-screen-filter-vs-software.html", ["Mac privacy screen filter vs software", "physical privacy screen alternative MacBook", "Mac privacy filter screen sharing", "software privacy screen Mac", "Anti-spy screen vs privacy filter"]],
+  ["google-translate-alternatives-iphone.html", ["Google Translate alternatives iPhone", "Google Translate alternative for travel", "iPhone travel translator app", "Apple Translate vs Google Translate vs Translation Specialist", "offline travel translator iPhone"]],
+  ["japan-travel-translator-app-iphone.html", ["best translator app for Japan iPhone", "translate Japanese menu iPhone", "Japan travel translation app offline", "vertical Japanese menu camera translator", "Tokyo train signs translator iPhone"]],
+  ["travel-translator-comparison-cn.html", ["出国翻译 App 推荐", "出国旅游翻译软件 iPhone", "日本旅游翻译 App 对比", "出国离线翻译对比", "出国翻译通 vs Apple翻译 vs Google翻译"]],
+  ["menu-camera-translator-guide-cn.html", ["iPhone 拍照翻译菜单", "出国点餐拍照翻译", "日文竖排菜单拍照翻译", "出国看懂外文菜单和路牌", "iPhone 实况文本翻译菜单"]]
   , ...freeToolsArticleKeywordsByFile
 ]);
