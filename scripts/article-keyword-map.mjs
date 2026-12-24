@@ -43,6 +43,8 @@ export const articleKeywordsByFile = new Map([
   ["google-translate-alternatives-iphone.html", ["Google Translate alternatives iPhone", "Google Translate alternative for travel", "iPhone travel translator app", "Apple Translate vs Google Translate vs Translation Specialist", "offline travel translator iPhone"]],
   ["japan-travel-translator-app-iphone.html", ["best translator app for Japan iPhone", "translate Japanese menu iPhone", "Japan travel translation app offline", "vertical Japanese menu camera translator", "Tokyo train signs translator iPhone"]],
   ["travel-translator-comparison-cn.html", ["出国翻译 App 推荐", "出国旅游翻译软件 iPhone", "日本旅游翻译 App 对比", "出国离线翻译对比", "出国翻译通 vs Apple翻译 vs Google翻译"]],
-  ["menu-camera-translator-guide-cn.html", ["iPhone 拍照翻译菜单", "出国点餐拍照翻译", "日文竖排菜单拍照翻译", "出国看懂外文菜单和路牌", "iPhone 实况文本翻译菜单"]]
+  ["menu-camera-translator-guide-cn.html", ["iPhone 拍照翻译菜单", "出国点餐拍照翻译", "日文竖排菜单拍照翻译", "出国看懂外文菜单和路牌", "iPhone 实况文本翻译菜单"]],
+  ["hide-window-screen-sharing-mac-cn.html", ["Mac 共享屏幕隐藏窗口", "腾讯会议共享屏幕隐藏通知", "Zoom 共享单个窗口 Mac", "Mac 会议防窥怎么设置", "Anti-spy screen Lite Mac"]],
+  ["automatic-bike-ride-tracker-cn.html", ["iPhone 自动记录骑行路线", "不用点开始的骑行记录 App", "iPhone 骑行自动写入 Apple 健康", "快乐轻骑自动骑行设置", "HappyRide 对比 Apple Watch 骑行"]]
   , ...freeToolsArticleKeywordsByFile
 ]);

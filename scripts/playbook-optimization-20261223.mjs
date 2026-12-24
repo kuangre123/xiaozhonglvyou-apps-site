@@ -452,6 +452,7 @@ export const newPages = [
       ["Should I use both a physical filter and screen-sharing software?", "If you travel frequently with sensitive data AND present on video calls, combining a removable magnetic filter for flights with macOS window hiding and Do Not Disturb for meetings covers both physical and remote exposure."]
     ],
     related: [
+      ["screenshot-blur-tool.html", "Free Screenshot Blur & Redact Tool (No Upload)"],
       ["mac-screen-privacy.html", "Mac Privacy Screen App: Hide Windows When Sharing"],
       ["hide-window-screen-sharing-mac.html", "How to Hide a Window While Screen Sharing on Mac"],
       ["screen-sharing-privacy-guide.html", "Hide Notifications When Screen Sharing on Mac"],

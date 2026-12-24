@@ -308,3 +308,19 @@ CrazyAIAgent by independent developer Bo Chen, with iPhone, iPad, Apple Watch, a
   2026 年 iPhone 出国旅游翻译 App 中文对比指南：横向比较 Apple 翻译、出国翻译通、Google 翻译与 Papago 的语音对话、菜单拍照 OCR、离线支持与行前测试步骤。
 - [iPhone 拍照翻译菜单怎么用？出国点餐、路牌与离线排查指南](https://www.xiaozhonglvyou.com/menu-camera-translator-guide-cn.html)
   iPhone 拍照翻译国外菜单、日文竖排、超市配料表与车站指示牌 5 步教程：对比 Apple 系统实况文本与出国翻译通拍照 OCR 流程，并附弱网/离线排查方法。
+## Travel & privacy free browser tools (EN & ZH)
+
+- [Free Travel Phrase & Allergy Card Generator (PNG)](https://www.xiaozhonglvyou.com/travel-phrase-cards.html)
+  Free local browser generator for bilingual travel phrase and food allergy cards in 7 languages (Japanese, Korean, French, Spanish, Thai, German, Italian) with full-screen display and 1080px PNG export.
+- [免费出国旅游点餐与食物过敏卡片生成器（中英日韩泰法）](https://www.xiaozhonglvyou.com/travel-phrase-cards-cn.html)
+  免费本地浏览器工具：一键生成日语、韩语、法语、西班牙语、泰语、德语、意大利语双语出国旅游点餐与食物过敏卡片，支持全屏大字展示和高清 PNG 导出。
+- [Free Screenshot Blur & Redact Tool (No Upload)](https://www.xiaozhonglvyou.com/screenshot-blur-tool.html)
+  Free zero-upload browser tool to pixelate, blur, or permanently black-out sensitive text, emails, billing numbers, and API keys in PNG/JPEG/WebP screenshots with flattened PNG export.
+- [免费在线截图打码与隐私涂抹工具：本地马赛克、模糊、涂黑](https://www.xiaozhonglvyou.com/screenshot-blur-tool-cn.html)
+  免费零上传本地浏览器截图打码工具：支持拖框添加马赛克、模糊与纯黑覆盖，永久扁平化导出 PNG，隐藏截图中的邮箱、金额、密钥与敏感消息。
+## Chinese Mac privacy & cycling guides
+
+- [Mac 共享屏幕怎么隐藏窗口和通知？Zoom、腾讯会议与防窥指南](https://www.xiaozhonglvyou.com/hide-window-screen-sharing-mac-cn.html)
+  Mac 共享屏幕隐私中文指南：腾讯会议、Zoom、飞书与 Teams 单窗口共享、macOS 共享时自动屏蔽通知、桌面空间隔离以及 Anti-spy screen Lite 与 PrivacyGuard 扩展实操。
+- [iPhone 自动记录骑行路线怎么设置？对比 Apple Watch 与快乐轻骑](https://www.xiaozhonglvyou.com/automatic-bike-ride-tracker-cn.html)
+  iPhone 自动记录骑行路线中文教程：对比快乐轻骑后台自动识别、Apple Watch 体能训练提醒与手动骑行 App，详解 4 步 iOS 后台定位与 Apple 健康设置。

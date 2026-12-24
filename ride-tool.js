@@ -122,8 +122,8 @@
       updateUnits(); invalidate();
     } catch (error) { fields.unit.value = activeUnit; showError(error); }
   });
-  form.addEventListener("submit", function (event) {
-    event.preventDefault(); invalidate(); telemetry("tool_start");
+  function runCalculation(customStatus) {
+    invalidate(); telemetry("tool_start");
     try {
       var mode = fields.mode.value;
       // Invalid intermediate number input must not become an assumed zero stop.
@@ -136,14 +136,18 @@
       find("result-moving").textContent = displayDuration(result.movingSeconds);
       find("result-breaks").textContent = displayDuration(result.breakSeconds);
       find("result-elapsed").textContent = displayDuration(result.elapsedSeconds);
-      resultNode.hidden = false; status.textContent = words.done; telemetry("tool_success");
+      resultNode.hidden = false; status.textContent = customStatus || words.done; telemetry("tool_success");
     } catch (error) { showError(error); }
+  }
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    runCalculation();
   });
   find("sample").addEventListener("click", function () {
     var factor = activeUnit === "mi" ? MILE_KM : 1;
     [["distance", 30], ["speed", 20]].forEach(function (pair) { var text = Number((pair[1] / factor).toPrecision(12)).toString(); fields[pair[0]].value = text; canonical[pair[0]] = { value: pair[1], text: text, unit: activeUnit }; });
     fields.hours.value = "1"; fields.minutes.value = "30"; fields.seconds.value = "0"; fields.breaks.value = "15";
-    invalidate(activeUnit === "km" ? words.sample : words.sampleOther);
+    runCalculation(zh ? "已载入并计算示例：30 公里、骑行 1 小时 30 分、停留 15 分钟。" : "Example calculated: 30 km, 1 h 30 min moving, and 15 min stopped.");
   });
   find("reset").addEventListener("click", function () {
     fields.distance.value = ""; fields.speed.value = "";

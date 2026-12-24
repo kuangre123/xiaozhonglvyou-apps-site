@@ -271,6 +271,7 @@ export const translatorPages = [
       ["Is Google Translate enough for Japan, or should I carry an alternative?", "Carrying two apps is safer. Google Translate is useful for fast signs, while pairing it with Apple Translate, Translation Specialist, or Papago gives you a second check when vertical kanji or polite spoken replies come out unclear."]
     ],
     related: [
+      ["travel-phrase-cards.html", "Free Travel Phrase & Allergy Card Generator (PNG)"],
       ["google-translate-alternatives-iphone.html", "Google Translate Alternatives for iPhone Travel (2026)"],
       ["voice-camera-translator-guide.html", "How to Translate a Menu on iPhone: Camera & Photos"],
       ["offline-translation-iphone-guide.html", "Offline Translation on iPhone: What Works Without Data"],
@@ -372,6 +373,7 @@ export const translatorPages = [
       ["去日本旅游拍照翻译竖排菜单哪个更准？", "竖排日文和艺术字体最容易让实时镜头识别乱跳。无论使用出国翻译通、Apple 实况文本还是 Papago，先拍一张清晰静止照片、裁切到单个菜品区域再翻译，准确率都会显著高于直接对着菜单晃动扫描。"]
     ],
     related: [
+      ["travel-phrase-cards-cn.html", "免费出国旅游点餐与食物过敏卡片生成器（PNG）"],
       ["travel-translator-cn.html", "出国翻译通：iPhone 语音、拍照 OCR 与离线翻译详解"],
       ["menu-camera-translator-guide-cn.html", "iPhone 拍照翻译菜单怎么用？出国点餐与路牌排查指南"],
       ["best-travel-translator-apps-iphone.html", "Best Translator Apps for Travel on iPhone (English)"],
@@ -472,6 +474,7 @@ export const translatorPages = [
       ["有食物过敏可以只靠拍照翻译菜单判断吗？", "不建议。很多餐厅高汤（如日本木鱼花高汤）、酱汁或坚果油不会完整写在菜名里。严重过敏人群请提前准备人工核对好的外文过敏说明卡，并在点餐时用语音再次向店员确认。"]
     ],
     related: [
+      ["travel-phrase-cards-cn.html", "免费出国旅游点餐与食物过敏卡片生成器（PNG）"],
       ["travel-translator-comparison-cn.html", "出国旅游翻译 App 推荐（2026）：4 款方案对比"],
       ["travel-translator-cn.html", "出国翻译通：语音、拍照 OCR 与离线翻译详情"],
       ["voice-camera-translator-guide.html", "How to Translate a Menu on iPhone (English Guide)"],
