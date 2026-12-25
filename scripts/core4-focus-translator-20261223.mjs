@@ -616,6 +616,7 @@ function renderTranslatorPage(p, hashes) {
 
 // Pillar 1A: Refocus English homepage (#apps Core-4 first + More Apps shelf + subdued #web-games + Core-4 #guides)
 function updateEnglishHomepage(original) {
+  if (original.includes('data-ui-theme="spacedesign-warm-20261225"')) return original;
   let html = original;
 
   // Extract the 9 app cards from #apps regardless of current order/shelf wrapper
@@ -709,6 +710,7 @@ function updateEnglishHomepage(original) {
 
 // Pillar 1B: Refocus zh-cn.html — put Core-4 #apps FIRST, #decision-guide SECOND, #browser-tools-cn THIRD, push #new-portfolio-apps & #web-games to BOTTOM!
 function updateChineseHomepage(original) {
+  if (original.includes('data-ui-theme="spacedesign-warm-20261225"')) return original;
   let html = original;
 
   // Extract sections inside <main>

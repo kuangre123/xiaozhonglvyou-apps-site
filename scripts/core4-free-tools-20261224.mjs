@@ -433,7 +433,7 @@ function updateHomeBrowserTools(html, isZh) {
     const cards =
       '<a class="region-card" href="travel-phrase-cards.html"><strong>Travel phrase &amp; allergy card generator</strong><span>Build bilingual point-and-show cards in 7 travel languages and save a PNG locally for offline trips.</span></a>' +
       '<a class="region-card" href="screenshot-blur-tool.html"><strong>Screenshot blur &amp; redaction tool</strong><span>Pixelate, blur, or black-out sensitive emails, amounts, and keys locally before sharing screenshots.</span></a>';
-    out = out.replace(/(<section[^>]*id="browser-tools"[\s\S]*?<a class="region-card" href="chrome-extensions\.html">)/, `${cards}$1`);
+    out = out.replace(/(<section[^>]*id="browser-tools"[\s\S]*?)(<a class="region-card" href="chrome-extensions\.html">)/, `$1${cards}$2`);
   }
   return minifyHtml(out);
 }
